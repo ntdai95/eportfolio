@@ -223,13 +223,13 @@ function Projects() {
                 <li>
                   Implemented Isolation Forest from the published algorithm rather than a
                   library, then scored 1,093,203 eBird observations from British
-                  Columbia, processed with PySpark.
+                  Columbia, processed with PySpark. The top 100 reached 12% precision,
+                  a 16x lift.
                 </li>
                 <li>
                   Engineered features from species frequency, geospatial position, and
                   cyclical time encoding, using stratified sampling across eight quantile
-                  bins to preserve the species frequency distribution. Surfaced flagged
-                  records at 12% precision in the top 100, a 16x lift on a 0.75% base rate.
+                  bins to preserve the species frequency distribution.
                 </li>
                 <li>
                   Identified uneven geographic density that made the model miss unusual records in crowded regions. Proposed rank transformation and sampling based on local density to address the problem.

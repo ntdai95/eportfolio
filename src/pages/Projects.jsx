@@ -221,14 +221,14 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Implemented Isolation Forest in NumPy from the published algorithm rather
-                  than a library, then scored 1,093,203 eBird observations from British
-                  Columbia, processed with PySpark, reaching ROC-AUC 0.67.
+                  Implemented Isolation Forest from the published algorithm rather than a
+                  library, then ran it on 1,093,203 eBird observations from British
+                  Columbia using PySpark for distributed processing.
                 </li>
                 <li>
                   Engineered features from species frequency, geospatial position, and
-                  cyclical time encoding, then stratified sampling across eight quantile
-                  bins, which preserved the distribution and kept runtime linear in tree count.
+                  cyclical time encoding, using stratified sampling across eight quantile
+                  bins to keep the class distribution honest.
                 </li>
                 <li>
                   Identified uneven geographic density that made the model miss unusual records in crowded regions. Proposed rank transformation and sampling based on local density to address the problem.

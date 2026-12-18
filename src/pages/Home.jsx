@@ -172,9 +172,9 @@ function Home() {
               For my IoT intrusion-detection capstone, I compared six
               classifiers on 206,000 network flows and selected binary XGBoost
               under a 1% false-positive budget. I also implemented Isolation
-              Forest from the published paper in PySpark and ran it on
-              1,093,203 records, then tested lead-lag relationships with
-              stationarity checks and Granger causality.
+              Forest from the published paper in NumPy and ran it on 1,093,203
+              PySpark processed records, then tested lead-lag relationships
+              with stationarity checks and Granger causality.
             </p>
             <p>
               On the engineering side, I split a marketplace into six Flask

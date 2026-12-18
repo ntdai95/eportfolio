@@ -190,7 +190,7 @@ function Home() {
               than have a reviewer find them later.
             </p>
             <p>
-              I placed in the top 250 of about 1,500 teams in IMC's 64 Bids
+              I placed in the top 250 of 1,500 participants in IMC's 64 Bids
               challenge and deployed a multi-output regression service for the
               Shell.ai Hackathon 2025.
             </p>

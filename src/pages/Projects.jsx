@@ -235,10 +235,10 @@ function Projects() {
                 <span className="tag">NumPy</span>
                 <span className="tag">PySpark</span>
                 <span className="tag">Isolation Forest</span>
+                <span className="tag">ROC-AUC</span>
                 <span className="tag">Anomaly Detection</span>
                 <span className="tag">Feature Engineering</span>
                 <span className="tag">Stratified Sampling</span>
-                <span className="tag">ROC-AUC</span>
                 <span className="tag">Data Pipeline</span>
                 <span className="tag">Experimentation</span>
               </div>
@@ -325,11 +325,11 @@ function Projects() {
                 <span className="tag">Concurrency</span>
                 <span className="tag">Goroutines</span>
                 <span className="tag">Channels</span>
+                <span className="tag">Pipeline</span>
                 <span className="tag">Parallel Computing</span>
                 <span className="tag">Image Processing</span>
                 <span className="tag">2D Convolution</span>
                 <span className="tag">BSP</span>
-                <span className="tag">Pipeline</span>
               </div>
               <p style={{ marginTop: '1rem' }}>
                 <a
@@ -502,9 +502,9 @@ function Projects() {
                 <span className="tag">Python</span>
                 <span className="tag">Coinbase Advanced Trade API</span>
                 <span className="tag">AWS EC2</span>
+                <span className="tag">pandas</span>
                 <span className="tag">Amazon SNS</span>
                 <span className="tag">boto3</span>
-                <span className="tag">pandas</span>
                 <span className="tag">Algorithmic Trading</span>
                 <span className="tag">Automation</span>
               </div>

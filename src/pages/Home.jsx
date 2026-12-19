@@ -449,9 +449,9 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Credentials</h3>
               <p className="muted">
-                Coursework from three universities, a Google data analytics
-                certificate, and honors spanning academics and competitive
-                chess.
+                Coursework from three universities, an Anthropic completion
+                badge, a Google data analytics certificate, and honors spanning
+                academics and competitive chess.
               </p>
               <Link to="/credentials" className="btn primary">
                 View credentials →

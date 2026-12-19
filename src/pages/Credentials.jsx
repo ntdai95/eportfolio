@@ -10,9 +10,42 @@ function Credentials() {
       {/* CERTIFICATES */}
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Certificates</h2></FadeIn>
+          <FadeIn><h2>Certificates &amp; Badges</h2></FadeIn>
 
           <StaggerGrid className="cards-grid">
+            <StaggerItem as="article" className="card">
+              <h3>Building with the Claude API</h3>
+              <p className="edu-meta">
+                Completion badge issued by Anthropic · Dec 2026 ·
+                Credential ID: 111a278b23c0d28a142004db67533240
+              </p>
+              <p className="muted">
+                Course covering prompting and prompt evaluation workflows, tool
+                use, retrieval-augmented generation with embeddings and BM25
+                search, prompt caching, Model Context Protocol servers and
+                clients, and agent architectures using chaining, routing, and
+                parallelization. 67 lessons across 9 hours with 8 quizzes.
+              </p>
+              <div className="tag-list">
+                <span className="tag">Prompt Evaluation</span>
+                <span className="tag">Tool Use</span>
+                <span className="tag">RAG</span>
+                <span className="tag">Embeddings</span>
+                <span className="tag">MCP</span>
+                <span className="tag">Agents</span>
+              </div>
+              <p style={{ marginTop: '1rem' }}>
+                <a
+                  href="https://academy.claude.com/verify/111a278b23c0d28a142004db67533240"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn primary"
+                >
+                  View credential →
+                </a>
+              </p>
+            </StaggerItem>
+
             <StaggerItem as="article" className="card">
               <h3>Google Advanced Data Analytics Specialization</h3>
               <p className="edu-meta">

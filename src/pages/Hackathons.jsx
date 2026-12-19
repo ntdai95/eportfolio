@@ -22,7 +22,7 @@ function Hackathons() {
               <p className="edu-meta">Shell.ai Hackathon 2025 · Jul 2025</p>
               <ul className="bullet-list">
                 <li>
-                  Built and deployed an inference system for multi-output regression
+                  Built and deployed an inference system for multi output regression
                   across 10 chemical blend properties, served through FastAPI on a
                   Dockerized AWS EC2 instance.
                 </li>
@@ -31,7 +31,7 @@ function Hackathons() {
                   MAPE of 0.64 versus XGBoost’s 1.29.
                 </li>
                 <li>
-                  Engineered entropy-based mixture metrics as model features and
+                  Engineered entropy based mixture metrics as model features and
                   serialized the preprocessing pipeline so training and inference stayed
                   consistent.
                 </li>

@@ -79,9 +79,9 @@ function Credentials() {
                 Department of Economics, University of Washington · Apr 2019
               </p>
               <p className="muted">
-                Undergraduate concentration awarded by the Department of
-                Economics in microeconomics, quantitative methods, and
-                managerial decision-making.
+                Concentration in econometric theory and practice, computational
+                finance, industrial organization and price analysis, and
+                investment and capital.
               </p>
               <div className="tag-list">
                 <span className="tag">Microeconomics</span>

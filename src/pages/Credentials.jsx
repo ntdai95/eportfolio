@@ -20,12 +20,9 @@ function Credentials() {
                 Credential ID: 111a278b23c0d28a142004db67533240
               </p>
               <p className="muted">
-                Completion badge covering prompting and prompt evaluation
-                workflows, tool use, retrieval-augmented generation with
-                embeddings and BM25 search, prompt caching, Model Context
-                Protocol servers and clients, and agent architectures using
-                chaining, routing, and parallelization. 67 lessons across 9
-                hours with 8 quizzes.
+                Completion badge covering prompting, prompt evaluation, tool use,
+                retrieval-augmented generation, prompt caching, Model Context
+                Protocol, and agent workflows.
               </p>
               <div className="tag-list">
                 <span className="tag">Prompt Evaluation</span>

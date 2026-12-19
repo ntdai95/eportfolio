@@ -139,67 +139,65 @@ function Home() {
           <FadeIn><h2>About</h2></FadeIn>
           <FadeIn delay={0.05}>
             <p>
-              Economics was my first degree, and statistics came with it. I
-              learned hypothesis testing at the University of Washington
-              before I learned to program properly, and I still use it more
-              than most of what came after.
+              Economics was my first degree, and statistics came with it. I learned
+              hypothesis testing at the University of Washington before I learned to
+              program properly, and I still use it more than most of what came after.
             </p>
             <p>
-              Next, I spent nearly two years supporting T-Mobile through
-              BeaconFire Inc., building Java and Spring Boot REST services
-              across five or more roaming microservices backed by Kafka and
-              Cassandra. I traced defects across service boundaries, kept
-              Cassandra queries under one second, and automated weekly Kafka
-              retries for rejected roaming tests, cutting manual effort by 80%.
+              Next, I spent nearly two years supporting T-Mobile through BeaconFire
+              Inc., building Java and Spring Boot REST services across five or more
+              roaming microservices backed by Kafka and Cassandra. I traced defects
+              across service boundaries, kept Cassandra queries under one second, and
+              automated weekly Kafka retries for rejected roaming tests, cutting manual
+              effort by 80%.
             </p>
             <p>
-              I am now completing an MEng in Applied Data Science at the
-              University of Victoria after earning an MS in Computer Science at
-              the University of Chicago. My work spans data science, machine
-              learning engineering, data engineering, and backend software
-              development.
+              I am now completing an MEng in Applied Data Science at the University of
+              Victoria after earning an MS in Computer Science at the University of
+              Chicago.
             </p>
             <p>
-              For my Ocean Data ML Platform, I built Bronze ingestion with
-              pandas and xarray, used Spark to harmonize 10.8 million NOAA and
-              Ocean Networks Canada observations, and produced a 3.69
-              million-row Gold forecasting table. I served retrieval and model
-              inference through FastAPI. A separate air-temperature benchmark
-              cut RMSE by 48% at twelve hours, while persistence still beat
+              For my Ocean Data ML Platform, I built Bronze ingestion with pandas and
+              xarray, used Spark to harmonize 10.8 million NOAA and Ocean Networks
+              Canada observations, and produced a 3.69 million row Gold forecasting
+              table. I served retrieval and model inference through FastAPI, and cut air
+              temperature RMSE by 48% at twelve hours, while persistence still beat
               XGBoost on water temperature.
             </p>
             <p>
-              For my IoT intrusion-detection capstone, I compared six
-              classifiers on 206,000 network flows and selected binary XGBoost
-              under a 1% false-positive budget. I also implemented Isolation
-              Forest from the published paper in NumPy and ran it on 1,093,203
-              PySpark processed records, then tested lead-lag relationships
-              with stationarity checks and Granger causality.
+              For my IoT intrusion detection capstone, I compared six classifiers on
+              206,000 network flows and selected binary XGBoost under a 1% false
+              positive budget.
             </p>
             <p>
-              On the engineering side, I split a marketplace into six Flask
-              services with isolated databases, published 27 versioned REST
-              endpoints with OpenAPI docs that four other teams used, and wrote
-              71 tests for a distributed reservation system.
+              On species data, I implemented the published Isolation Forest algorithm in
+              NumPy over 1,093,203 eBird records that PySpark had processed. A stock
+              sentiment study modelled volatility with GARCH(1,1) after checking
+              stationarity and testing for Granger causality, and only NVIDIA showed a
+              significant predictive effect.
             </p>
             <p>
-              The IoT benchmark initially leaked capture-session identity. Once
-              I split it honestly, PR-AUC fell from 0.981 to 0.125. On the
-              ocean forecaster, a persistence baseline beat a model with an R²
-              of 0.99975. I would rather find and report those results myself
-              than have a reviewer find them later.
+              On the engineering side, I split a marketplace into six Flask services
+              with isolated databases, published 27 versioned REST endpoints with
+              OpenAPI docs that four other teams used, and wrote 71 tests for a
+              distributed reservation system.
             </p>
             <p>
-              I placed in the top 250 of 1,500 participants in IMC's 64 Bids
-              challenge and deployed a multi-output regression service for the
-              Shell.ai Hackathon 2025.
+              The IoT benchmark initially leaked capture session identity. Once I split
+              it honestly, PR-AUC fell from 0.981 to 0.125. On the ocean forecaster, a
+              persistence baseline beat a model with an R² of 0.99975. I would rather
+              find and report those results myself than have a reviewer find them later.
             </p>
             <p>
-              I am looking for a co-op or internship in data science, machine
-              learning, data engineering, or software development. I am
-              available for a term beginning and ending between May 2027 and
-              April 2028. My Canadian study permit includes employment
-              authorization, so I do not require sponsorship.
+              I placed in the top 250 of 1,500 participants in IMC's 64 Bids challenge
+              and deployed a multi output regression service for the Shell.ai Hackathon
+              2025.
+            </p>
+            <p>
+              I am looking for a co-op or internship in data science, machine learning,
+              data engineering, or software development. I am available for a term
+              beginning and ending between May 2027 and April 2028. My Canadian study
+              permit includes employment authorization, so I do not require sponsorship.
             </p>
           </FadeIn>
 

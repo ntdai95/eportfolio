@@ -21,8 +21,8 @@ function Credentials() {
               </p>
               <p className="muted">
                 Completion badge covering prompting, prompt evaluation, tool use,
-                retrieval-augmented generation, prompt caching, Model Context
-                Protocol, and agent workflows.
+                retrieval-augmented generation, Model Context Protocol, and agent
+                workflows.
               </p>
               <div className="tag-list">
                 <span className="tag">Prompt Evaluation</span>
@@ -79,7 +79,8 @@ function Credentials() {
                 Department of Economics, University of Washington · Apr 2019
               </p>
               <p className="muted">
-                Coursework in microeconomics, quantitative methods, and
+                Undergraduate concentration awarded by the Department of
+                Economics in microeconomics, quantitative methods, and
                 managerial decision-making.
               </p>
               <div className="tag-list">

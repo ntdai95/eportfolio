@@ -268,7 +268,7 @@ function Home() {
                     Found that an IoT benchmark over 206,000 network flows leaked the identity of the capture session each flow came from. Under an honest split, PR-AUC fell from 0.981 to 0.125.
                   </li>
                   <li>
-                    Harmonized 10.8 million NOAA and Ocean Networks Canada observations into a 3.69 million-row forecasting table, served through FastAPI.
+                    Harmonized 10.8 million NOAA and Ocean Networks Canada observations into a 3.69 million row forecasting table, served through FastAPI.
                   </li>
                   <li>
                     Published 27 versioned REST endpoints that four peer teams built against, backed by 71 pytest tests.

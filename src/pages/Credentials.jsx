@@ -16,15 +16,16 @@ function Credentials() {
             <StaggerItem as="article" className="card">
               <h3>Building with the Claude API</h3>
               <p className="edu-meta">
-                Completion badge issued by Anthropic · Dec 2026 ·
+                Issued by Anthropic · Dec 2026 ·
                 Credential ID: 111a278b23c0d28a142004db67533240
               </p>
               <p className="muted">
-                Course covering prompting and prompt evaluation workflows, tool
-                use, retrieval-augmented generation with embeddings and BM25
-                search, prompt caching, Model Context Protocol servers and
-                clients, and agent architectures using chaining, routing, and
-                parallelization. 67 lessons across 9 hours with 8 quizzes.
+                Completion badge covering prompting and prompt evaluation
+                workflows, tool use, retrieval-augmented generation with
+                embeddings and BM25 search, prompt caching, Model Context
+                Protocol servers and clients, and agent architectures using
+                chaining, routing, and parallelization. 67 lessons across 9
+                hours with 8 quizzes.
               </p>
               <div className="tag-list">
                 <span className="tag">Prompt Evaluation</span>

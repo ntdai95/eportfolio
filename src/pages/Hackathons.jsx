@@ -73,6 +73,16 @@ function Hackathons() {
                 <span className="tag">Algorithmic Trading</span>
                 <span className="tag">Optimization</span>
               </div>
+              <p style={{ marginTop: '1rem' }}>
+                <a
+                  href="https://github.com/ntdai95/IMC-64-Bids-Coding-Challenge"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn primary"
+                >
+                  View GitHub code →
+                </a>
+              </p>
             </TiltCard>
 
             <TiltCard className="card project-card">

@@ -22,18 +22,13 @@ function Hackathons() {
               <p className="edu-meta">Shell.ai Hackathon 2025 · Jul 2025</p>
               <ul className="bullet-list">
                 <li>
-                  Built and deployed an inference system for multi output regression
-                  across 10 chemical blend properties, served through FastAPI on a
-                  Dockerized AWS EC2 instance.
+                  Built and deployed multi output regression across 10 blend properties through FastAPI on Dockerized AWS EC2.
                 </li>
                 <li>
-                  Advanced CatBoost to deployment based on 5-fold cross-validation with a
-                  MAPE of 0.64 versus XGBoost’s 1.29.
+                  Advanced CatBoost to deployment based on 5-fold cross-validation with a MAPE of 0.64 versus XGBoost’s 1.29.
                 </li>
                 <li>
-                  Engineered entropy based mixture metrics as model features and
-                  serialized the preprocessing pipeline so training and inference stayed
-                  consistent.
+                  Engineered entropy based mixture metrics and serialized preprocessing so training and inference stay consistent.
                 </li>
               </ul>
               <div className="tag-list">
@@ -68,12 +63,10 @@ function Hackathons() {
                   Engineered Java trading algorithms for order execution and portfolio rebalancing against a hard time budget per round.
                 </li>
                 <li>
-                  Tested and profiled the code under competition constraints, fixing
-                  the paths that were too slow to place.
+                  Tested and profiled the code under competition constraints, fixing the paths that were too slow to place.
                 </li>
                 <li>
-                  Reached the final round, placing top 250 of 1,500
-                  participants.
+                  Reached the final round, placing top 250 of 1,500 participants.
                 </li>
               </ul>
               <div className="tag-list">
@@ -91,13 +84,10 @@ function Hackathons() {
               <p className="edu-meta">Uncommon Hacks 2021 · Apr 2021</p>
               <ul className="bullet-list">
                 <li>
-                  Built KoronaKiller with Python and Pygame, a 2D simulation
-                  modeling player health and event-driven interactions in real
-                  time.
+                  Built KoronaKiller with Python and Pygame, a 2D simulation modeling player health and event-driven interactions in real time.
                 </li>
                 <li>
-                  Implemented continuous background scrolling, randomized object
-                  spawning, and collision detection.
+                  Implemented continuous background scrolling, randomized object spawning, and collision detection.
                 </li>
                 <li>
                   Shipped a working demo inside the 48-hour hackathon window.

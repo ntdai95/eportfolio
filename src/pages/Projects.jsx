@@ -26,19 +26,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Harmonized 10.8 million NOAA and Ocean Networks Canada observations into
-                  Bronze, Silver and Gold layers, validating each boundary so any figure can be
-                  traced back to what the instrument actually reported.
+                  Harmonized 10.8 million NOAA and Ocean Networks Canada records into Bronze, Silver and Gold layers with lineage.
                 </li>
                 <li>
-                  Diagnosed the data as the limit on water temperature after persistence beat
-                  XGBoost across all seven horizons. The same pipeline cut air temperature
-                  RMSE by 48% at twelve hours.
+                  Cut air temperature RMSE by 48% against persistence in a fixed parameter positive control at twelve hours.
                 </li>
                 <li>
-                  Served predictions and natural language search through FastAPI, Qdrant and
-                  Ollama, reaching hit@k of 0.9 and term recall of 0.85 on held out queries
-                  covering every document.
+                  Served semantic search behind FastAPI, Qdrant and Ollama at hit@k 0.9 and term recall 0.85 on held out queries.
                 </li>
               </ul>
               <div className="tag-list">
@@ -81,15 +75,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Compared six supervised classifiers on 206,000 CIC IoT-DIAD 2024
-                  flows after splitting the data first. Binary XGBoost reached 99.5%
-                  recall at a 0.94% false positive rate.
+                  Compared six supervised classifiers on 206,000 CIC IoT-DIAD 2024 flows with preprocessing fit on training only.
                 </li>
                 <li>
-                  Tested the models on four separate holdout conditions and identified capture sessions leaking into the benchmark. PR-AUC fell from 0.981 to 0.125, with a 25.35% false positive rate.
+                  Selected binary XGBoost under a 1% false positive budget, reaching 99.5% recall at 0.94% FPR and 0.989 PR-AUC.
                 </li>
                 <li>
-                  Engineered an integrity check that rebuilt connection counts over 60 second windows on a shortened capture. It confirmed that the context features used only past data and no labels.
+                  Designed a four condition holdout that exposed capture session leakage, dropping PR-AUC from 0.981 to 0.125.
                 </li>
               </ul>
               <div className="tag-list">
@@ -125,19 +117,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Built the SQLite database layer and the FastAPI interoperability service
-                  connecting our facility to four independently built peer systems, over 27
-                  versioned REST endpoints with published OpenAPI docs.
+                  Delivered 27 versioned REST endpoints, published OpenAPI documentation and secured each behind session tokens.
                 </li>
                 <li>
-                  Modeled users, reservations and transactions as half hour blocks for
-                  conflict detection and cancellations, backed by 71 pytest tests across
-                  the API, database and reservation rules.
+                  Validated API, database, and booking logic with 71 pytest tests rerun on every code change across all three layers.
                 </li>
                 <li>
-                  Negotiated a shared HTTP contract with four other teams, tested against
-                  their live implementations and secured each endpoint by checking the age
-                  and permissions of every session.
+                  Negotiated one shared booking contract with four teams, then tested against the services they built independently.
                 </li>
               </ul>
               <div className="tag-list">
@@ -176,15 +162,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Split an auction platform into six Flask REST services covering items, users, auctions, transactions, watchlist and messaging, each behind its own MySQL database.
+                  Split a marketplace into six Flask services with isolated MySQL schemas, preventing changes from breaking callers.
                 </li>
                 <li>
-                  Routed events between services through RabbitMQ and stored delivered
-                  messages in MongoDB, pairing a relational and a document store in the
-                  same system.
+                  Routed durable messages through RabbitMQ and stored them in MongoDB across six independently deployed services.
                 </li>
                 <li>
-                  Deployed all 14 containers with Docker Compose, sequencing startup so each service's database was ready before the service depending on it.
+                  Containerized the full stack with 14 Docker containers, dependency ordered startup, and a shared bridge network.
                 </li>
               </ul>
               <div className="tag-list">
@@ -221,13 +205,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Built one binary classifier per tag for 50 social tags across 84,103 Music4All-EN tracks, comparing logistic regression, linear SVM and Naive Bayes over TF-IDF and bag of words at micro F1 0.320.
+                  Trained one classifier per tag over 84,103 song lyrics, reaching micro F1 0.320 across 50 social tags.
                 </li>
                 <li>
-                  Held out 1,723 artists so that no artist appeared on both sides of the split, costing only 0.011 micro F1, and showed the default cut of 0.5 scored 0.067 against 0.320 once the cut moved to 0.15.
+                  Held out 1,723 artists so none spanned the split, which cost only 0.011 micro F1 and showed little artist leakage.
                 </li>
                 <li>
-                  Added a MiniLM sentence embedding baseline on the same tags and the same splits that tied TF-IDF at micro F1 0.315 against 0.320, evidence that tag noise rather than the features sets the ceiling.
+                  Measured a MiniLM embedding baseline that tied TF-IDF at micro F1 0.315, showing tag noise set the ceiling.
                 </li>
               </ul>
               <div className="tag-list">
@@ -266,13 +250,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Implemented Isolation Forest in NumPy from the published algorithm rather than a library, then scored 1,093,203 eBird observations from British Columbia, with PySpark upstream, reaching ROC-AUC 0.67.
+                  Implemented the published Isolation Forest algorithm in NumPy on 1,093,203 eBird records, reaching ROC-AUC 0.67.
                 </li>
                 <li>
-                  Engineered species frequency, geospatial and cyclical time features, then stratified samples across eight quantile bins to preserve the data distribution and verify runtime scaling linear in tree count.
+                  Stratified samples across eight quantile bins to preserve the data distribution and verify linear runtime scaling.
                 </li>
                 <li>
-                  Identified geographic swamping, where dense regions made the model miss genuinely unusual records in crowded locations, and proposed rank transformation plus local density subsampling as mitigations.
+                  Identified geographic swamping in dense regions and proposed rank transformation plus local density subsampling.
                 </li>
               </ul>
               <div className="tag-list">
@@ -310,17 +294,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Built a sentiment pipeline over 15,194 raw tweets of which 861 were tied to 10 tech stocks,
-                  combining X API data, SQLite and Neo4j storage, and FinTwitBERT sentiment
-                  scoring.
+                  Processed 15,194 raw tweets and analyzed the 861 tied to 10 tech stocks, stored across both SQLite and Neo4j.
                 </li>
                 <li>
-                  Weighted daily sentiment by engagement and tested it against returns with
-                  Granger causality, finding a statistically significant predictive effect
-                  for NVIDIA but weak signal elsewhere.
+                  Tested engagement weighted sentiment against returns with Granger causality, significant only for NVIDIA.
                 </li>
                 <li>
-                  Modeled volatility with GARCH(1,1) after checking stationarity for each series, and identified persistent volatility clustering across the major tech names.
+                  Modelled equity volatility across major tech stocks with GARCH(1,1), showing persistent volatility clustering.
                 </li>
               </ul>
               <div className="tag-list">
@@ -354,15 +334,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Built an image processing engine in Go supporting grayscale, sharpening,
-                  blurring, and edge detection through custom 2D convolution kernels.
+                  Wrote a Go image engine applying grayscale, sharpening, blurring and edge detection through 2D convolution kernels.
                 </li>
                 <li>
-                  Implemented sequential, fan-in/fan-out and bulk synchronous parallel execution models using goroutines, channels and sync.WaitGroup.
+                  Scaled the engine with fan-in/fan-out and bulk synchronous parallel models on goroutines, channels and WaitGroups.
                 </li>
                 <li>
-                  Reduced runtime by 20% with the fan-in/fan-out pipeline and 30% with the
-                  BSP model while processing batches of more than 30 images.
+                  Reduced runtime by 20% with fan-in/fan-out and by 30% with bulk synchronous execution on batches of over 30 images.
                 </li>
               </ul>
               <div className="tag-list">
@@ -399,17 +377,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Designed nested REST routes for channels, messages, and threaded replies,
-                  backing a browser client that made ten fetch calls to a Flask API.
+                  Defined nested REST routes for channels, messages and threaded replies, called through fetch from a JavaScript client.
                 </li>
                 <li>
-                  Modeled users, channels, messages, and membership across four SQLite
-                  tables, including a join table that tracked the last message each user saw.
+                  Stored users, channels, messages and membership across four SQLite tables with foreign key constraints enforced.
                 </li>
                 <li>
-                  Routed the client with the History API so channel and thread URLs stayed
-                  shareable, and secured accounts with hashed passwords and an authkey token
-                  checked on every request.
+                  Secured accounts with hashed passwords and an authkey token, and made thread URLs shareable through the History API.
                 </li>
               </ul>
               <div className="tag-list">
@@ -443,13 +417,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Compared three model families on the same ticket routing task: TF-IDF with a linear SVM, retrieval over a kNN index, and DistilBERT embeddings feeding a classifier.
+                  Benchmarked TF-IDF with a linear SVM, retrieval kNN and DistilBERT on the same support ticket routing task.
                 </li>
                 <li>
-                  Trained one DistilBERT encoder to label ticket type, priority and queue together, so the three labels stay consistent rather than drifting apart across three separate models.
+                  Classified ticket type, priority and queue, where retrieval kNN at k=5 beat DistilBERT on queue, 0.702 against 0.597.
                 </li>
                 <li>
-                  Built a Streamlit demo that shows the retrieved neighbor tickets behind each prediction, so a reviewer can see why the model routed a ticket the way it did.
+                  Shipped a Streamlit demo that shows the retrieved neighbor tickets behind each prediction.
                 </li>
               </ul>
               <div className="tag-list">
@@ -484,19 +458,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Compared baseline, SMOTE, class weighting and a quantum feature transform
-                  across tuned XGBoost and neural network classifiers on imbalanced loan
-                  approval data.
+                  Evaluated XGBoost and MLP classifiers across baseline, SMOTE, class weighting and a 12 qubit quantum transform.
                 </li>
                 <li>
-                  Split rows into inlier and outlier partitions with Isolation Forest and
-                  trained a specialist ensemble per partition, pooling their predictions as
-                  a mixture of experts at evaluation time.
+                  Partitioned rows with Isolation Forest and pooled one specialist per partition as a mixture of experts.
                 </li>
                 <li>
-                  Added a PennyLane feature transform using 12 simulated qubits and wrapped
-                  every tuned model in a Fairlearn constraint that balanced false positive
-                  and false negative rates across age and income.
+                  Enforced a Fairlearn constraint balancing false positive and false negative rates across age and income.
                 </li>
               </ul>
               <div className="tag-list">
@@ -532,15 +500,13 @@ function Projects() {
               </p>
               <ul className="bullet-list">
                 <li>
-                  Implemented a mean reversion engine that polls live Coinbase data on a
-                  fixed interval, keeps rolling one hour price windows in memory, buys
-                  1% dips and sells on 2% rises.
+                  Launched a mean reversion engine that buys 1% dips and sells on 2% rises over rolling one hour Coinbase price windows.
                 </li>
                 <li>
-                  Added a second strategy that buys only when the 8 period EMA is above the 20 period EMA, price is above the 200 period EMA and the trade still clears fees, with per market limits set in a CSV file.
+                  Added an EMA strategy that buys only when the 8 period EMA is above the 20 and price is above the 200 period EMA.
                 </li>
                 <li>
-                  Backtested both strategies on four months of polled Coinbase market data, then deployed the bot to AWS EC2 with per market thresholds, cooldowns and open trade caps driven from a CSV config.
+                  Backtested both strategies on four months of Coinbase data and deployed to AWS EC2 with CSV cooldowns and open trade caps.
                 </li>
               </ul>
               <div className="tag-list">

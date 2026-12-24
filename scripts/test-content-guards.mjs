@@ -74,8 +74,8 @@ try {
   assertMutationBlocked(
     'Ocean result drift',
     'src/pages/Projects.jsx',
-    'RMSE by 48% at twelve hours.',
-    'RMSE by 47% at twelve hours.',
+    'RMSE by 48% against persistence',
+    'RMSE by 47% against persistence',
     "Ocean Data ML Platform with RAG is missing resume fact '48%'"
   )
   assertMutationBlocked(

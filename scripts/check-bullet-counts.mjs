@@ -42,14 +42,14 @@ const normalize = (text) =>
 // cross-surface verifier checks all three sources; this local guard stops a
 // website-only edit from bypassing that contract during build and deployment.
 const projectContract = [
-  ['Multi-Stage IoT Intrusion Detection', ['206,000', '99.5%', '0.94%', '0.981', '0.125', '60 second']],
-  ['Ocean Data ML Platform with RAG', ['water temperature', 'persistence', 'seven', 'horizons', 'air temperature', '48%', 'hit@k', '0.9', 'term recall', '0.85', 'FastAPI', 'Qdrant', 'Ollama']],
-  ['Anomaly Detection at Scale on Species Data', ['Isolation Forest', 'PySpark', 'geographic', 'density']],
-  ['Auction Marketplace Microservices', ['Flask REST services', 'MySQL', 'RabbitMQ', 'MongoDB', '14 containers', 'Docker Compose']],
+  ['Multi-Stage IoT Intrusion Detection', ['206,000', '99.5%', '0.94%', '0.981', '0.125']],
+  ['Ocean Data ML Platform with RAG', ['persistence', 'air temperature', '48%', 'hit@k', '0.9', 'term recall', '0.85', 'FastAPI', 'Qdrant', 'Ollama']],
+  ['Anomaly Detection at Scale on Species Data', ['Isolation Forest', 'geographic', 'density']],
+  ['Auction Marketplace Microservices', ['Flask services', 'MySQL', 'RabbitMQ', 'MongoDB', '14 Docker containers']],
   ['Automated Crypto Trading Bot', ['1%', '2%', '8 period', '20', '200 period', 'four months', 'AWS EC2', 'CSV', 'cooldowns', 'open trade']],
-  ['Distributed Facility Reservation System', ['27', 'OpenAPI', '71', 'pytest', 'session', 'permission']],
+  ['Distributed Facility Reservation System', ['27', 'OpenAPI', '71', 'pytest', 'session']],
   ['End-to-End Multi-Output Fuel Blending System', ['10', 'blend properties', 'FastAPI', 'Docker', 'AWS EC2', 'CatBoost', 'XGBoost', '0.64', '1.29', 'entropy', 'serialized', 'preprocessing']],
-  ['Predicting Social Tags from Song Lyrics', ['84,103', 'Music4All-EN', '50 social tags', '0.320', '1,723', '0.011', '0.067', '0.15', 'MiniLM', '0.315']],
+  ['Predicting Social Tags from Song Lyrics', ['84,103', '50 social tags', '0.320', '1,723', '0.011', 'MiniLM', '0.315']],
   ['Stock Sentiment Analysis', ['15,194', '861', '10 tech stocks', 'NVIDIA', 'GARCH(1,1)', 'SQLite', 'Neo4j']],
   ['Belay Real-Time Chat Application', ['nested REST routes', 'History API', 'hashed passwords', 'authkey', 'fetch']],
   ['Loan Approval Classifier', ['XGBoost', 'SMOTE', 'quantum', 'Isolation Forest', 'mixture of experts', '12', 'Fairlearn', 'age', 'income']],
@@ -122,9 +122,12 @@ for (const project of projects) {
     failed = true
   }
   for (const [index, bullet] of project.bullets.entries()) {
-    if (bullet !== SHELL_MODEL_BULLET && (bullet.length < 120 || bullet.length > 230)) {
+    // 2026-12-23: every card now carries the same three bullets as the resume,
+    // LinkedIn and the GitHub profile, word for word, so the card length follows
+    // the resume's range instead of the old 120-230 card-only range.
+    if (bullet !== SHELL_MODEL_BULLET && (bullet.length < 85 || bullet.length > 125)) {
       console.error(
-        `FAIL ${projectsPath}: ${project.title} bullet ${index + 1} has ${bullet.length} characters; expected 120-230`
+        `FAIL ${projectsPath}: ${project.title} bullet ${index + 1} has ${bullet.length} characters; expected 85-125`
       )
       failed = true
     }

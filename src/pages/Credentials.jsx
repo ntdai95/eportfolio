@@ -181,14 +181,14 @@ function Credentials() {
                 <li><strong>Applied Linear Algebra and Numerical Analysis</strong> (AMATH 352)</li>
                 <li><strong>Beginning Scientific Computing</strong> (AMATH 301)</li>
                 <li><strong>Computational Finance and Financial Econometrics</strong> (ECON 424)</li>
-                <li><strong>Databases and Data Modelling</strong> (INFO 330)</li>
+                <li><strong>Databases and Data Modeling</strong> (INFO 330)</li>
                 <li><strong>Econometric Theory and Practice</strong> (ECON 482)</li>
                 <li><strong>Elements of Statistical Methods</strong> (STAT 311)</li>
-                <li><strong>Foundational Skills for Data Science</strong> (INFO 201)</li>
                 <li><strong>Industrial Organization and Price Analysis</strong> (ECON 404)</li>
                 <li><strong>Introduction to Differential Equations and Applications</strong> (AMATH 351)</li>
                 <li><strong>Investment, Capital, and Finance</strong> (ECON 422)</li>
                 <li><strong>Partial Differential Equations and Waves</strong> (AMATH 353)</li>
+                <li><strong>Technical Foundations of Informatics</strong> (INFO 201)</li>
               </ul>
             </StaggerItem>
           </StaggerGrid>

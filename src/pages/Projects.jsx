@@ -210,51 +210,6 @@ function Projects() {
             </TiltCard>
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/isolation-forest.jpg" alt="Anomaly Detection at Scale on Species Data" loading="lazy" />
-              </div>
-              <span className="featured-badge">★ Featured</span>
-              <h3>Anomaly Detection at Scale on Species Data (Team of 3)</h3>
-              <p className="edu-meta">
-                Systems for Massive Datasets (CSC 502)
-                <br />
-                University of Victoria, Mar 2026 – Apr 2026
-              </p>
-              <ul className="bullet-list">
-                <li>
-                  Implemented Isolation Forest in NumPy from the published algorithm rather than a library, then scored 1,093,203 eBird observations from British Columbia, with PySpark upstream, reaching ROC-AUC 0.67.
-                </li>
-                <li>
-                  Engineered species frequency, geospatial and cyclical time features, then stratified samples across eight quantile bins to preserve the data distribution and verify runtime scaling linear in tree count.
-                </li>
-                <li>
-                  Identified geographic swamping, where dense regions made the model miss genuinely unusual records in crowded locations, and proposed rank transformation plus local density subsampling as mitigations.
-                </li>
-              </ul>
-              <div className="tag-list">
-                <span className="tag">Python</span>
-                <span className="tag">NumPy</span>
-                <span className="tag">PySpark</span>
-                <span className="tag">Isolation Forest</span>
-                <span className="tag">ROC-AUC</span>
-                <span className="tag">Anomaly Detection</span>
-                <span className="tag">Feature Engineering</span>
-                <span className="tag">Stratified Sampling</span>
-                <span className="tag">Data Pipeline</span>
-                <span className="tag">Experimentation</span>
-              </div>
-              <p style={{ marginTop: '1rem' }}>
-                <a
-                  href="https://github.com/ntdai95/CSC502-Final-Project"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn primary"
-                >
-                  View GitHub code →
-                </a>
-              </p>
-            </TiltCard>
-            <TiltCard className="card project-card">
-              <div className="project-card-img-wrap">
                 <img src="/images/lyrics-tagging.jpg" alt="Predicting Social Tags from Song Lyrics" loading="lazy" />
               </div>
               <span className="featured-badge">★ Featured</span>
@@ -290,6 +245,51 @@ function Projects() {
               <p style={{ marginTop: '1rem' }}>
                 <a
                   href="https://github.com/ntdai95/CSC575-Final-Project"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn primary"
+                >
+                  View GitHub code →
+                </a>
+              </p>
+            </TiltCard>
+            <TiltCard className="card project-card">
+              <div className="project-card-img-wrap">
+                <img src="/images/isolation-forest.jpg" alt="Anomaly Detection at Scale on Species Data" loading="lazy" />
+              </div>
+              <span className="featured-badge">★ Featured</span>
+              <h3>Anomaly Detection at Scale on Species Data (Team of 3)</h3>
+              <p className="edu-meta">
+                Systems for Massive Datasets (CSC 502)
+                <br />
+                University of Victoria, Mar 2026 – Apr 2026
+              </p>
+              <ul className="bullet-list">
+                <li>
+                  Implemented Isolation Forest in NumPy from the published algorithm rather than a library, then scored 1,093,203 eBird observations from British Columbia, with PySpark upstream, reaching ROC-AUC 0.67.
+                </li>
+                <li>
+                  Engineered species frequency, geospatial and cyclical time features, then stratified samples across eight quantile bins to preserve the data distribution and verify runtime scaling linear in tree count.
+                </li>
+                <li>
+                  Identified geographic swamping, where dense regions made the model miss genuinely unusual records in crowded locations, and proposed rank transformation plus local density subsampling as mitigations.
+                </li>
+              </ul>
+              <div className="tag-list">
+                <span className="tag">Python</span>
+                <span className="tag">NumPy</span>
+                <span className="tag">PySpark</span>
+                <span className="tag">Isolation Forest</span>
+                <span className="tag">ROC-AUC</span>
+                <span className="tag">Anomaly Detection</span>
+                <span className="tag">Feature Engineering</span>
+                <span className="tag">Stratified Sampling</span>
+                <span className="tag">Data Pipeline</span>
+                <span className="tag">Experimentation</span>
+              </div>
+              <p style={{ marginTop: '1rem' }}>
+                <a
+                  href="https://github.com/ntdai95/CSC502-Final-Project"
                   target="_blank"
                   rel="noreferrer"
                   className="btn primary"

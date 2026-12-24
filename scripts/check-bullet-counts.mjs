@@ -181,8 +181,8 @@ const expectedFeaturedOrder = [
   'Multi-Stage IoT Intrusion Detection (Team of 7)',
   'Distributed Facility Reservation System (Team of 4)',
   'Auction Marketplace Microservices (Team of 4)',
-  'Anomaly Detection at Scale on Species Data (Team of 3)',
   'Predicting Social Tags from Song Lyrics (Team of 2)',
+  'Anomaly Detection at Scale on Species Data (Team of 3)',
 ]
 const projectSource = fs.readFileSync(path.join(root, projectsPath), 'utf8')
 const featuredOrder = [...projectSource.matchAll(/<TiltCard className="card project-card">(.*?)<\/TiltCard>/gs)]

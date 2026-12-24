@@ -407,7 +407,7 @@ function Projects() {
               </div>
               <h3>Support Ticket Triage (Team of 4)</h3>
               <p className="edu-meta">
-                Selected Topics in Computer Engineering: AI (ECE 569A)
+                Selected Topics in Computer Engineering: Artificial Intelligence (ECE 569A)
                 <br />
                 University of Victoria, May 2026 – Jun 2026
               </p>

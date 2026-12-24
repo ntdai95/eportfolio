@@ -253,7 +253,7 @@ const attributionContract = [
       'Belay Real-Time Chat Application':
         'Web Development (MPCS 52553) <br /> University of Chicago, Jan 2022 – Feb 2022',
       'Support Ticket Triage (Team of 4)':
-        'Selected Topics in Computer Engineering: AI (ECE 569A) <br /> University of Victoria, May 2026 – Jun 2026',
+        'Selected Topics in Computer Engineering: Artificial Intelligence (ECE 569A) <br /> University of Victoria, May 2026 – Jun 2026',
       'Loan Approval Classifier (Team of 6)':
         'Data Mining (CSC 503) <br /> University of Victoria, Jul 2026 – Aug 2026',
       'Automated Crypto Trading Bot': 'Personal Project <br /> Feb 2025 – Jul 2025',

@@ -131,7 +131,7 @@ function Credentials() {
                 <li><strong>Algorithms and Data Models</strong> (CSC 501)</li>
                 <li><strong>Information Theory</strong> (ECE 515)</li>
                 <li><strong>Optimization for Machine Learning</strong> (ECE 503)</li>
-                <li><strong>Systems for Massive Datasets</strong> (ECE 502)</li>
+                <li><strong>Systems for Massive Datasets</strong> (CSC 502)</li>
                 <li><strong>Data Analysis and Pattern Recognition</strong> (ECE 535)</li>
                 <li><strong>Data Mining</strong> (CSC 503)</li>
                 <li><strong>Selected Topics in Computer Engineering: Artificial Intelligence</strong> (ECE 569A)</li>

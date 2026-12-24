@@ -59,7 +59,7 @@ function Hackathons() {
               <p className="edu-meta">IMC 64 Bids Coding Challenge · Oct 2021</p>
               <ul className="bullet-list">
                 <li>
-                  Engineered Java trading algorithms for order execution and portfolio rebalancing against a hard time budget per round.
+                  Wrote Java solutions that stopped reading an order book once a trade was possible and found the most profitable flat options position.
                 </li>
                 <li>
                   Tested and profiled the code under competition constraints, fixing the paths that were too slow to place.

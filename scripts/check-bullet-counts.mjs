@@ -55,7 +55,7 @@ const projectContract = [
   ['Loan Approval Classifier', ['XGBoost', 'SMOTE', 'quantum', 'Isolation Forest', 'mixture of experts', '12', 'Fairlearn', 'age', 'income']],
   ['Parallel Image Processing Engine', ['20%', '30%', 'fan-in/fan-out', 'bulk synchronous', '2D convolution']],
   ['Support Ticket Triage', ['TF IDF', 'SVM', 'kNN', 'DistilBERT', 'type', 'priority', 'queue', 'Streamlit', 'retrieved']],
-  ['Algorithmic Trading & Execution Optimization', ['Java', 'order execution', 'portfolio rebalancing', 'final round', 'top 250', '1,500']],
+  ['Algorithmic Trading & Execution Optimization', ['Java', 'order book', 'flat options position', 'final round', 'top 250', '1,500']],
   ['KoronaKiller', ['team of 3', 'Python', '2D simulation', 'player health', 'event driven', 'continuous background scrolling', 'randomized object', 'collision detection', '48 hour']],
 ]
 

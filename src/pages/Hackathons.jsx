@@ -17,7 +17,6 @@ function Hackathons() {
               <div className="project-card-img-wrap">
                 <img src="/images/shell-fuel.jpg" alt="Sustainable fuel blending graphs" loading="lazy" />
               </div>
-              <span className="featured-badge">★ Featured</span>
               <h3>End-to-End Multi-Output Fuel Blending System</h3>
               <p className="edu-meta">Shell.ai Hackathon 2025 · Jul 2025</p>
               <ul className="bullet-list">

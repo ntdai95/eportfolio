@@ -108,7 +108,6 @@ function Projects() {
               <div className="project-card-img-wrap">
                 <img src="/images/reservation-system.jpeg" alt="Distributed Facility Reservation System" loading="lazy" />
               </div>
-              <span className="featured-badge">★ Featured</span>
               <h3>Distributed Facility Reservation System (Team of 4)</h3>
               <p className="edu-meta">
                 Applied Software Engineering (MPCS 51220)
@@ -153,7 +152,6 @@ function Projects() {
               <div className="project-card-img-wrap">
                 <img src="/images/auction-microservices.jpg" alt="Auction Marketplace Microservices" loading="lazy" />
               </div>
-              <span className="featured-badge">★ Featured</span>
               <h3>Auction Marketplace Microservices (Team of 4)</h3>
               <p className="edu-meta">
                 Topics in Software Engineering (MPCS 51205)
@@ -196,7 +194,6 @@ function Projects() {
               <div className="project-card-img-wrap">
                 <img src="/images/lyrics-tagging.jpg" alt="Predicting Social Tags from Song Lyrics" loading="lazy" />
               </div>
-              <span className="featured-badge">★ Featured</span>
               <h3>Predicting Social Tags from Song Lyrics (Team of 2)</h3>
               <p className="edu-meta">
                 Music Retrieval Techniques (CSC 575)
@@ -241,7 +238,6 @@ function Projects() {
               <div className="project-card-img-wrap">
                 <img src="/images/isolation-forest.jpg" alt="Anomaly Detection at Scale on Species Data" loading="lazy" />
               </div>
-              <span className="featured-badge">★ Featured</span>
               <h3>Anomaly Detection at Scale on Species Data (Team of 3)</h3>
               <p className="edu-meta">
                 Systems for Massive Datasets (CSC 502)

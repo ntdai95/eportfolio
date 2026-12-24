@@ -182,12 +182,16 @@ for (const project of projectCards) {
 const expectedFeaturedOrder = [
   'Ocean Data ML Platform with RAG',
   'Multi-Stage IoT Intrusion Detection (Team of 7)',
-  'Distributed Facility Reservation System (Team of 4)',
-  'Auction Marketplace Microservices (Team of 4)',
-  'Predicting Social Tags from Song Lyrics (Team of 2)',
-  'Anomaly Detection at Scale on Species Data (Team of 3)',
 ]
 const projectSource = fs.readFileSync(path.join(root, projectsPath), 'utf8')
+// 2026-12-23: only Ocean and IoT are featured, on every surface. No other card,
+// including the hackathon cards, may carry the badge.
+const hackathonBadges = (fs.readFileSync(path.join(root, 'src/pages/Hackathons.jsx'), 'utf8')
+  .match(/featured-badge/g) || []).length
+if (hackathonBadges !== 0) {
+  console.error(`FAIL src/pages/Hackathons.jsx: ${hackathonBadges} featured badge(s); only Ocean and IoT are featured`)
+  failed = true
+}
 const featuredOrder = [...projectSource.matchAll(/<TiltCard className="card project-card">(.*?)<\/TiltCard>/gs)]
   .filter((match) => match[1].includes('featured-badge'))
   .map((match) => match[1].match(/<h3>(.*?)<\/h3>/s)?.[1].trim())

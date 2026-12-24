@@ -171,10 +171,10 @@ function Home() {
             </p>
             <p>
               On species data, I implemented the published Isolation Forest algorithm in
-              NumPy over 1,093,203 eBird records that PySpark had processed. A stock
-              sentiment study modelled volatility with GARCH(1,1) after checking
-              stationarity and testing for Granger causality, and only NVIDIA showed a
-              significant predictive effect.
+              NumPy over 1,093,203 eBird records that PySpark had processed. A lyrics
+              tagging study recovered 50 listener tags from words alone, where a MiniLM
+              embedding baseline tied TF-IDF at micro F1 0.315 and tag noise, not the
+              representation, set the ceiling.
             </p>
             <p>
               On the engineering side, I split a marketplace into six Flask services
@@ -428,7 +428,7 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Projects</h3>
               <p className="muted">
-                Eleven projects spanning network security, distributed data
+                Twelve projects spanning network security, distributed data
                 platforms, NLP, algorithmic trading, and financial modeling,
                 most with GitHub code behind them.
               </p>
@@ -440,7 +440,7 @@ function Home() {
               <h3>Hackathons</h3>
               <p className="muted">
                 Shell.ai's fuel-blending challenge, IMC's 64 Bids trading
-                competition, and a 48-hour game jam.
+                competition, and the 48-hour Uncommon Hacks hackathon.
               </p>
               <Link to="/hackathons" className="btn primary">
                 View hackathon work →

@@ -55,7 +55,7 @@ const projectContract = [
   ['Loan Approval Classifier', ['XGBoost', 'SMOTE', 'quantum', 'Isolation Forest', 'mixture of experts', '12', 'Fairlearn', 'age', 'income']],
   ['Parallel Image Processing Engine', ['20%', '30%', 'fan-in/fan-out', 'bulk synchronous', '2D convolution']],
   ['Support Ticket Triage', ['TF IDF', 'SVM', 'kNN', 'DistilBERT', 'type', 'priority', 'queue', 'Streamlit', 'retrieved']],
-  ['Algorithmic Trading & Execution Optimization', ['Java', 'order book', 'flat options position', 'final round', 'top 250', '1,500']],
+  ['Order Book Parsing & Options Optimization', ['Java', 'order book', 'flat options position', 'time to expiry', 'final round', 'top 250', '1,500']],
   ['KoronaKiller', ['team of 3', 'Python', '2D simulation', 'player health', 'event driven', 'continuous background scrolling', 'randomized object', 'collision detection', '48 hour']],
 ]
 
@@ -263,7 +263,7 @@ const attributionContract = [
     hackathonsPath,
     {
       'End-to-End Multi-Output Fuel Blending System': 'Shell.ai Hackathon 2025 · Jul 2025',
-      'Algorithmic Trading &amp; Execution Optimization': 'IMC 64 Bids Coding Challenge · Oct 2021',
+      'Order Book Parsing &amp; Options Optimization': 'IMC 64 Bids Coding Challenge · Oct 2021',
       'KoronaKiller (Team of 3)': 'Uncommon Hacks 2021 · Apr 2021',
     },
   ],

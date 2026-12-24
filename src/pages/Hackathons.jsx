@@ -55,14 +55,14 @@ function Hackathons() {
               <div className="project-card-img-wrap">
                 <img src="/images/imc-trading.jpg" alt="Trading candlestick chart" loading="lazy" />
               </div>
-              <h3>Algorithmic Trading &amp; Execution Optimization</h3>
+              <h3>Order Book Parsing &amp; Options Optimization</h3>
               <p className="edu-meta">IMC 64 Bids Coding Challenge · Oct 2021</p>
               <ul className="bullet-list">
                 <li>
                   Wrote Java solutions that stopped reading an order book once a trade was possible and found the most profitable flat options position.
                 </li>
                 <li>
-                  Tested and profiled the code under competition constraints, fixing the paths that were too slow to place.
+                  Converted time to expiry into years for option math and rejected out of range prices and times instead of returning wrong answers.
                 </li>
                 <li>
                   Reached the final round, placing top 250 of 1,500 participants.

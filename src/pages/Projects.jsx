@@ -255,6 +255,51 @@ function Projects() {
             </TiltCard>
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
+                <img src="/images/lyrics-tagging.jpg" alt="Predicting Social Tags from Song Lyrics" loading="lazy" />
+              </div>
+              <span className="featured-badge">★ Featured</span>
+              <h3>Predicting Social Tags from Song Lyrics (Team of 2)</h3>
+              <p className="edu-meta">
+                Music Retrieval Techniques (CSC 575)
+                <br />
+                University of Victoria, Oct 2026 – Dec 2026
+              </p>
+              <ul className="bullet-list">
+                <li>
+                  Built one binary classifier per tag for 50 social tags across 84,103 Music4All-EN tracks, comparing logistic regression, linear SVM and Naive Bayes over TF-IDF and bag of words at micro F1 0.320.
+                </li>
+                <li>
+                  Held out 1,723 artists so that no artist appeared on both sides of the split, costing only 0.011 micro F1, and showed the default cut of 0.5 scored 0.067 against 0.320 once the cut moved to 0.15.
+                </li>
+                <li>
+                  Added a MiniLM sentence embedding baseline on the same tags and the same splits that tied TF-IDF at micro F1 0.315 against 0.320, evidence that tag noise rather than the features sets the ceiling.
+                </li>
+              </ul>
+              <div className="tag-list">
+                <span className="tag">Python</span>
+                <span className="tag">scikit-learn</span>
+                <span className="tag">TF-IDF</span>
+                <span className="tag">Transformers</span>
+                <span className="tag">NLP</span>
+                <span className="tag">Multi-Label Classification</span>
+                <span className="tag">Logistic Regression</span>
+                <span className="tag">Streamlit</span>
+                <span className="tag">GitHub Actions</span>
+                <span className="tag">Experimentation</span>
+              </div>
+              <p style={{ marginTop: '1rem' }}>
+                <a
+                  href="https://github.com/ntdai95/CSC575-Final-Project"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn primary"
+                >
+                  View GitHub code →
+                </a>
+              </p>
+            </TiltCard>
+            <TiltCard className="card project-card">
+              <div className="project-card-img-wrap">
                 <img src="/images/stock-sentiment-analysis.jpg" alt="Stock Sentiment Analysis" loading="lazy" />
               </div>
               <h3>Stock Sentiment Analysis (Team of 4)</h3>

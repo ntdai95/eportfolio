@@ -49,6 +49,7 @@ const projectContract = [
   ['Automated Crypto Trading Bot', ['1%', '2%', '8 period', '20', '200 period', 'four months', 'AWS EC2', 'CSV', 'cooldowns', 'open trade']],
   ['Distributed Facility Reservation System', ['27', 'OpenAPI', '71', 'pytest', 'session', 'permission']],
   ['End-to-End Multi-Output Fuel Blending System', ['10', 'blend properties', 'FastAPI', 'Docker', 'AWS EC2', 'CatBoost', 'XGBoost', '0.64', '1.29', 'entropy', 'serialized', 'preprocessing']],
+  ['Predicting Social Tags from Song Lyrics', ['84,103', 'Music4All-EN', '50 social tags', '0.320', '1,723', '0.011', '0.067', '0.15', 'MiniLM', '0.315']],
   ['Stock Sentiment Analysis', ['15,194', '861', '10 tech stocks', 'NVIDIA', 'GARCH(1,1)', 'SQLite', 'Neo4j']],
   ['Belay Real-Time Chat Application', ['nested REST routes', 'History API', 'hashed passwords', 'authkey', 'fetch']],
   ['Loan Approval Classifier', ['XGBoost', 'SMOTE', 'quantum', 'Isolation Forest', 'mixture of experts', '12', 'Fairlearn', 'age', 'income']],
@@ -181,6 +182,7 @@ const expectedFeaturedOrder = [
   'Distributed Facility Reservation System (Team of 4)',
   'Auction Marketplace Microservices (Team of 4)',
   'Anomaly Detection at Scale on Species Data (Team of 3)',
+  'Predicting Social Tags from Song Lyrics (Team of 2)',
 ]
 const projectSource = fs.readFileSync(path.join(root, projectsPath), 'utf8')
 const featuredOrder = [...projectSource.matchAll(/<TiltCard className="card project-card">(.*?)<\/TiltCard>/gs)]
@@ -236,6 +238,8 @@ const attributionContract = [
         'Topics in Software Engineering (MPCS 51205) <br /> University of Chicago, Feb 2021 – Mar 2021',
       'Anomaly Detection at Scale on Species Data (Team of 3)':
         'Systems for Massive Datasets (CSC 502) <br /> University of Victoria, Mar 2026 – Apr 2026',
+      'Predicting Social Tags from Song Lyrics (Team of 2)':
+        'Music Retrieval Techniques (CSC 575) <br /> University of Victoria, Oct 2026 – Dec 2026',
       'Stock Sentiment Analysis (Team of 4)':
         'Algorithms and Data Models (CSC 501) <br /> University of Victoria, Nov 2025 – Dec 2025',
       'Parallel Image Processing Engine': 'Personal Project <br /> Apr 2022 – May 2022',
@@ -315,8 +319,8 @@ for (const relativePath of [
   }
 }
 
-if (attributionsChecked !== 14) {
-  console.error(`FAIL website attributions: checked ${attributionsChecked} cards; expected 14`)
+if (attributionsChecked !== 15) {
+  console.error(`FAIL website attributions: checked ${attributionsChecked} cards; expected 15`)
   failed = true
 }
 

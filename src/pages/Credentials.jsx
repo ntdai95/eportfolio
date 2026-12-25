@@ -198,7 +198,7 @@ function Credentials() {
       {/* AWARDS & LANGUAGES */}
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Honors, Awards &amp; Languages</h2></FadeIn>
+          <FadeIn><h2>Honours, Awards &amp; Languages</h2></FadeIn>
 
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">

@@ -450,7 +450,7 @@ function Home() {
               <h3>Credentials</h3>
               <p className="muted">
                 Coursework from three universities, an Anthropic completion
-                badge, a Google data analytics certificate, and honors spanning
+                badge, a Google data analytics certificate, and honours spanning
                 academics and competitive chess.
               </p>
               <Link to="/credentials" className="btn primary">

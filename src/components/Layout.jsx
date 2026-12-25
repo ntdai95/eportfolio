@@ -134,7 +134,7 @@ function Layout({ children }) {
             type="button"
             className="theme-toggle"
             id="themeToggle"
-            aria-label="Toggle color theme"
+            aria-label="Toggle colour theme"
             onClick={toggleTheme}
           >
             {theme === 'light' ? '☀️' : '🌙'}

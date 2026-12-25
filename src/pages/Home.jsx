@@ -429,7 +429,7 @@ function Home() {
               <h3>Projects</h3>
               <p className="muted">
                 Twelve projects spanning network security, distributed data
-                platforms, NLP, algorithmic trading, and financial modeling,
+                platforms, NLP, algorithmic trading, and financial modelling,
                 most with GitHub code behind them.
               </p>
               <Link to="/projects" className="btn primary">

@@ -419,7 +419,7 @@ function Projects() {
                   Classified ticket type, priority and queue, where retrieval kNN at k=5 beat DistilBERT on queue, 0.702 against 0.597.
                 </li>
                 <li>
-                  Shipped a Streamlit demo that shows the retrieved neighbor tickets behind each prediction.
+                  Shipped a Streamlit demo that shows the retrieved neighbour tickets behind each prediction.
                 </li>
               </ul>
               <div className="tag-list">

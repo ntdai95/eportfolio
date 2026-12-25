@@ -93,13 +93,13 @@ function Hackathons() {
               <p className="edu-meta">Uncommon Hacks 2021 · Apr 2021</p>
               <ul className="bullet-list">
                 <li>
-                  Built KoronaKiller with Python and Pygame, a 2D simulation modelling player health and event-driven interactions in real time.
+                  Built KoronaKiller with Python and Pygame, a 2D simulation modelling player health and event driven interactions in real time.
                 </li>
                 <li>
                   Implemented continuous background scrolling, randomized object spawning, and collision detection.
                 </li>
                 <li>
-                  Shipped a working demo inside the 48-hour hackathon window.
+                  Shipped a working demo inside the 48 hour hackathon window.
                 </li>
               </ul>
               <div className="tag-list">

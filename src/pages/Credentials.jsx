@@ -124,7 +124,7 @@ function Credentials() {
                 </div>
                 <div>
                   <h3>University of Victoria</h3>
-                  <p className="edu-meta">Graduate-level Data Science coursework</p>
+                  <p className="edu-meta">Graduate Data Science coursework</p>
                 </div>
               </div>
               <ul className="bullet-list">
@@ -149,7 +149,7 @@ function Credentials() {
                 </div>
                 <div>
                   <h3>University of Chicago</h3>
-                  <p className="edu-meta">Graduate-level Computer Science coursework</p>
+                  <p className="edu-meta">Graduate Computer Science coursework</p>
                 </div>
               </div>
               <ul className="bullet-list">

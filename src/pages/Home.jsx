@@ -439,8 +439,8 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Hackathons</h3>
               <p className="muted">
-                Shell.ai's fuel-blending challenge, IMC's 64 Bids trading
-                competition, and the 48-hour Uncommon Hacks hackathon.
+                Shell.ai's fuel blending challenge, IMC's 64 Bids trading
+                competition, and the 48 hour Uncommon Hacks hackathon.
               </p>
               <Link to="/hackathons" className="btn primary">
                 View hackathon work →

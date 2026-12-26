@@ -1185,36 +1185,175 @@ a:hover {
   line-height: 1.65;
 }
 
-.cta-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
-}
-
-.cta-links {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.5rem 2rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid rgba(148, 163, 184, 0.1);
-}
-
-.cta-link-item {
-  display: inline-flex;
+/* Contact: who and when on the left, one row per way to reach me on the right */
+.contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem;
   align-items: center;
-  gap: 0.4rem;
-  color: var(--text-2);
-  font-size: 0.88rem;
-  text-decoration: none;
-  transition: color var(--t) var(--ease);
+  padding: 2.75rem;
+  text-align: left;
 }
 
-.cta-link-item:hover {
-  color: var(--blue);
+.contact-card h3 {
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+
+.contact-card .contact-intro > p {
+  margin: 0 0 1.75rem;
+  max-width: none;
+  color: var(--text-2);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.contact-facts {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.contact-facts > div {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.contact-facts dt,
+.contact-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.contact-facts dd {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.contact-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  background: var(--bg-card);
+  color: var(--text);
   text-decoration: none;
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease), transform var(--t) var(--ease);
+}
+
+.contact-row:hover {
+  border-color: var(--border-hi);
+  background: var(--bg-card-hover);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.contact-row.primary {
+  border-color: rgba(56, 189, 248, 0.45);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(74, 222, 128, 0.1));
+}
+
+.contact-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--blue);
+}
+
+.contact-row.primary .contact-icon {
+  background: var(--grad);
+  color: #071428;
+}
+
+.contact-icon svg { width: 1.15rem; height: 1.15rem; }
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 0.1rem;
+}
+
+.contact-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.contact-arrow {
+  color: var(--text-3);
+  transition: color var(--t) var(--ease), transform var(--t) var(--ease);
+}
+
+.contact-row:hover .contact-arrow {
+  color: var(--blue);
+  transform: translateX(3px);
+}
+
+.contact-list > li { position: relative; }
+
+.contact-row.primary { padding-right: 6rem; }
+
+.contact-copy {
+  position: absolute;
+  top: 50%;
+  right: 1.1rem;
+  transform: translateY(-50%);
+  min-width: 4.5rem;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--border-hi);
+  border-radius: var(--r-pill);
+  background: var(--bg-card);
+  color: var(--blue);
+  font: 600 0.75rem var(--font);
+  cursor: pointer;
+  transition: background var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+
+.contact-copy:hover { background: var(--soft); border-color: var(--blue); }
+
+@media (max-width: 860px) {
+  .contact-card { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 2rem 1.5rem; }
+}
+
+@media (max-width: 520px) {
+  .contact-card { padding: 1.75rem 1.25rem; }
+  .contact-facts > div { grid-template-columns: 1fr; gap: 0.2rem; }
+  /* On phones a tap opens the mail app and a long press copies, so the button goes */
+  .contact-copy { display: none; }
+  .contact-row, .contact-row.primary { gap: 0.8rem; padding: 0.85rem 0.95rem; }
+  .contact-icon { width: 2.25rem; height: 2.25rem; }
+  .contact-value { font-size: 0.92rem; }
+}
+
+@media (max-width: 400px) {
+  .contact-arrow { display: none; }
 }
 
 /* ============================================================
@@ -1428,7 +1567,6 @@ h1, h2, h3 {
   .metric, .metric-value, .metric-label,
   .edu-meta, .skill-label, .skill-row,
   .footer-inner, .footer-links, .footer-links a,
-  .cta-actions, .cta-links, .cta-link-item,
   .preloader-name, .activity-header,
   .timeline-item::before, .progress-bar,
   .section h2, .card h3 {
@@ -1757,8 +1895,6 @@ p, li { text-wrap: pretty; }
   transition: color var(--t) var(--ease);
 }
 .back-link:hover { color: var(--blue); text-decoration: none; }
-
-.cta-link-item svg { width: 1rem; height: 1rem; flex: none; }
 
 /* The badge wraps between its parts, never inside one */
 .badge-seg { white-space: nowrap; }

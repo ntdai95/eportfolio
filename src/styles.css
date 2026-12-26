@@ -1750,6 +1750,9 @@ p, li { text-wrap: pretty; }
 /* Centred copy reads best with even line lengths */
 .cta-card p { text-wrap: balance; }
 
+/* Names that must not split at their hyphen */
+.nowrap { white-space: nowrap; }
+
 /* Phone overrides stay last so they win over the base rules above */
 @media (max-width: 520px) {
   .badge-available {

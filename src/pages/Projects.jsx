@@ -15,7 +15,7 @@ function Projects() {
           <StaggerGrid className="cards-grid two-col">
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/ocean-data.jpg" alt="Ocean Data ML Platform with RAG" loading="lazy" />
+                <img src="/images/ocean-data.jpg" alt="Deep blue ocean surface with breaking waves" loading="lazy" />
               </div>
               <span className="featured-badge">★ Featured</span>
               <h3>Ocean Data ML Platform with RAG</h3>
@@ -280,7 +280,7 @@ function Projects() {
             </TiltCard>
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/stock-sentiment-analysis.jpg" alt="Stock Sentiment Analysis" loading="lazy" />
+                <img src="/images/stock-sentiment-analysis.jpg" alt="Hands holding a phone with a candlestick stock chart" loading="lazy" />
               </div>
               <h3>Stock Sentiment Analysis (Team of 4)</h3>
               <p className="edu-meta">
@@ -320,7 +320,7 @@ function Projects() {
             </TiltCard>
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/parallel-engine.jpg" alt="Parallel Image Processing Engine" loading="lazy" />
+                <img src="/images/parallel-engine.jpg" alt="City skyline in slices showing the original, grayscale, blur, sharpen and edge detection filters" loading="lazy" />
               </div>
               <h3>Parallel Image Processing Engine</h3>
               <p className="edu-meta">
@@ -486,7 +486,7 @@ function Projects() {
             </TiltCard>
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/crypto-trading-bot.jpg" alt="Bitcoin price history chart" loading="lazy" />
+                <img src="/images/crypto-trading-bot.jpg" alt="Gold Bitcoin coin on a dark background" loading="lazy" />
               </div>
               <h3>Automated Crypto Trading Bot</h3>
               <p className="edu-meta">

@@ -64,7 +64,7 @@ function Home() {
             </p>
             <p className="hero-subtitle">
               I am an Applied Data Science MEng candidate at UVic. Before that
-              I spent nearly two years on backend services for T-Mobile through
+              I spent nearly two years on backend services for <span className="nowrap">T-Mobile</span> through
               BeaconFire Inc. I am looking for a co-op or internship between May 2027 and April 2028 in
               software engineering, machine learning, data science, or data
               engineering, and I work mainly in Python, SQL and Spark.
@@ -105,7 +105,7 @@ function Home() {
                 <span className="metric-value">
                   <AnimatedNumber to={3} duration={1200} />
                 </span>
-                <span className="metric-label">Hackathons</span>
+                <span className="metric-label">Competitions</span>
               </div>
               <div className="metric">
                 <span className="metric-value">
@@ -144,7 +144,7 @@ function Home() {
               program properly, and I still use it more than most of what came after.
             </p>
             <p>
-              Next, I spent nearly two years supporting T-Mobile through BeaconFire
+              Next, I spent nearly two years supporting <span className="nowrap">T-Mobile</span> through BeaconFire
               Inc., building Java and Spring Boot REST services across five or more
               roaming microservices backed by Kafka and Cassandra. I traced defects
               across service boundaries, kept Cassandra queries under one second, and

@@ -15,7 +15,7 @@ function Hackathons() {
           <StaggerGrid className="cards-grid two-col">
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/shell-fuel.jpg" alt="Sustainable fuel blending graphs" loading="lazy" />
+                <img src="/images/shell-fuel.jpg" alt="Refinery stacks lit at dusk" loading="lazy" />
               </div>
               <h3>End-to-End Multi-Output Fuel Blending System</h3>
               <p className="edu-meta">Shell.ai Hackathon 2025 · Jul 2025</p>
@@ -87,7 +87,7 @@ function Hackathons() {
 
             <TiltCard className="card project-card">
               <div className="project-card-img-wrap">
-                <img src="/images/koronakiller-game.jpg" alt="KoronaKiller 2D game screenshot" loading="lazy" />
+                <img src="/images/koronakiller-game.jpg" alt="KoronaKiller hero, vaccine and virus characters from the game" loading="lazy" />
               </div>
               <h3>KoronaKiller (Team of 3)</h3>
               <p className="edu-meta">Uncommon Hacks 2021 · Apr 2021</p>

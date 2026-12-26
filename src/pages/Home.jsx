@@ -136,7 +136,7 @@ function Home() {
       {/* ABOUT */}
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>About</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">About</span></h2></FadeIn>
           <FadeIn delay={0.05}>
             <p>
               Economics was my first degree, and statistics came with it. I learned
@@ -283,7 +283,7 @@ function Home() {
       {/* EDUCATION */}
       <section className="section section-alt">
         <div className="container section-inner">
-          <FadeIn><h2>Education</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Education</span></h2></FadeIn>
 
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">
@@ -346,7 +346,7 @@ function Home() {
       {/* RECENT EXPERIENCE */}
       <section className="section section-darker">
         <div className="container section-inner">
-          <FadeIn><h2>Recent Experience</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Recent Experience</span></h2></FadeIn>
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">
               <h3>Math and Computer Science Teacher</h3>
@@ -417,7 +417,7 @@ function Home() {
       {/* QUICK NAV */}
       <section className="section section-alt">
         <div className="container section-inner">
-          <FadeIn><h2>Explore My Work</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Explore My Work</span></h2></FadeIn>
           <StaggerGrid className="cards-grid three-col">
             <StaggerItem as="article" className="card">
               <h3>Projects</h3>
@@ -458,7 +458,7 @@ function Home() {
       {/* CONTACT */}
       <section className="section" id="contact">
         <div className="container section-inner">
-          <FadeIn><h2>Get In Touch</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Get In Touch</span></h2></FadeIn>
           <FadeIn delay={0.08}>
             <div className="cta-card">
               <h3>Let's work together</h3>

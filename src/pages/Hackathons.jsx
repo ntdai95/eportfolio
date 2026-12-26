@@ -10,7 +10,7 @@ function Hackathons() {
     <PageTransition>
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Hackathons &amp; Coding Challenges</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Hackathons &amp; Coding Challenges</span></h2></FadeIn>
 
           <StaggerGrid className="cards-grid two-col">
             <TiltCard className="card project-card">

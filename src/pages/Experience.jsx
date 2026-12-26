@@ -9,7 +9,7 @@ function Experience() {
     <PageTransition>
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Professional Experience</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Professional Experience</span></h2></FadeIn>
 
           <StaggerGrid className="timeline">
             <StaggerItem className="timeline-item">

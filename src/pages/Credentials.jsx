@@ -10,7 +10,7 @@ function Credentials() {
       {/* CERTIFICATES */}
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Certificates &amp; Badges</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Certificates &amp; Badges</span></h2></FadeIn>
 
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">
@@ -106,7 +106,7 @@ function Credentials() {
       {/* COURSEWORK */}
       <section className="section section-alt">
         <div className="container section-inner">
-          <FadeIn><h2>Relevant Coursework</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Relevant Coursework</span></h2></FadeIn>
           <FadeIn delay={0.05}>
             <p className="muted">
               Selected courses that built my foundation in algorithms, data science,
@@ -198,7 +198,7 @@ function Credentials() {
       {/* AWARDS & LANGUAGES */}
       <section className="section">
         <div className="container section-inner">
-          <FadeIn><h2>Honours, Awards &amp; Languages</h2></FadeIn>
+          <FadeIn><h2><span className="page-title">Honours, Awards &amp; Languages</span></h2></FadeIn>
 
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">

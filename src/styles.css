@@ -303,6 +303,19 @@ a:hover {
   margin-top: 0.7rem;
 }
 
+/* Section titles: the bar runs under the whole title, one bar per line when it wraps */
+.section h2:has(> .page-title) { line-height: 1.6; margin-top: -0.25em; margin-bottom: 2.8rem; }
+.section h2:has(> .page-title)::after { content: none; }
+.page-title {
+  padding-bottom: 0.3em;
+  background-image: var(--grad);
+  background-size: 100% 4px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 /* ============================================================
    HERO
    ============================================================ */

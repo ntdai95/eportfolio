@@ -1737,6 +1737,9 @@ h1, h2, h3 {
 
 /* Skills and Results cards share one height */
 .highlight-grid > * > .card { height: 100%; }
+/* Results spread evenly down the card so both cards end on the same line */
+.highlight-grid > * > .card { display: flex; flex-direction: column; }
+.highlight-grid > * > .card > .bullet-list { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
 
 /* Fewer one word last lines in running text */
 p, li { text-wrap: pretty; }

@@ -157,41 +157,10 @@ function Home() {
               Chicago.
             </p>
             <p>
-              For my Ocean Data ML Platform, I built Bronze ingestion with pandas and
-              xarray, used Spark to harmonize 10.8 million NOAA and Ocean Networks
-              Canada observations, and produced a 3.69 million row Gold forecasting
-              table. I served retrieval and model inference through FastAPI, and cut air
-              temperature RMSE by 48% at twelve hours, while persistence still beat
-              XGBoost on water temperature.
-            </p>
-            <p>
-              For my IoT intrusion detection capstone, I compared six classifiers on
-              206,000 network flows and selected binary XGBoost under a 1% false
-              positive budget.
-            </p>
-            <p>
-              On species data, I implemented the published Isolation Forest algorithm in
-              NumPy over 1,093,203 eBird records that PySpark had processed. A lyrics
-              tagging study recovered 50 listener tags from words alone, where a MiniLM
-              embedding baseline tied TF-IDF at micro F1 0.315 and tag noise, not the
-              representation, set the ceiling.
-            </p>
-            <p>
-              On the engineering side, I split a marketplace into six Flask services
-              with isolated databases, published 27 versioned REST endpoints with
-              OpenAPI docs that four other teams used, and wrote 71 tests for a
-              distributed reservation system.
-            </p>
-            <p>
               The IoT benchmark initially leaked capture session identity. Once I split
               it honestly, PR-AUC fell from 0.981 to 0.125. On the ocean forecaster, a
               persistence baseline beat a model with an R² of 0.99975. I would rather
               find and report those results myself than have a reviewer find them later.
-            </p>
-            <p>
-              I placed in the top 250 of 1,500 participants in IMC's 64 Bids challenge
-              and deployed a multi output regression service for the Shell.ai Hackathon
-              2025.
             </p>
             <p>
               I am looking for a co-op or internship in data science, machine learning,
@@ -213,48 +182,70 @@ function Home() {
                       <span className="tag">Java</span>
                       <span className="tag">Go</span>
                       <span className="tag">SQL</span>
+                      <span className="tag">Cypher</span>
                       <span className="tag">MATLAB</span>
                       <span className="tag">JavaScript</span>
                       <span className="tag">HTML</span>
                       <span className="tag">CSS</span>
-                      <span className="tag">Cypher</span>
                     </div>
                   </div>
                   <div className="skill-row">
                     <span className="skill-label">ML / DS</span>
                     <div className="skill-tags">
+                      <span className="tag">PyTorch</span>
                       <span className="tag">scikit-learn</span>
                       <span className="tag">XGBoost</span>
                       <span className="tag">CatBoost</span>
-                      <span className="tag">PyTorch</span>
-                      <span className="tag">MLflow</span>
-                      <span className="tag">Optuna</span>
-                      <span className="tag">RAG</span>
                       <span className="tag">Sentence Transformers</span>
                       <span className="tag">DistilBERT</span>
+                      <span className="tag">Optuna</span>
+                      <span className="tag">MLflow</span>
+                      <span className="tag">pandas</span>
+                      <span className="tag">NumPy</span>
+                      <span className="tag">Time Series</span>
+                      <span className="tag">RAG</span>
+                      <span className="tag">Ollama</span>
                     </div>
                   </div>
                   <div className="skill-row">
                     <span className="skill-label">Data Eng</span>
                     <div className="skill-tags">
                       <span className="tag">Apache Spark</span>
+                      <span className="tag">PySpark</span>
                       <span className="tag">Kafka</span>
+                      <span className="tag">RabbitMQ</span>
                       <span className="tag">Cassandra</span>
                       <span className="tag">MongoDB</span>
-                      <span className="tag">RabbitMQ</span>
-                      <span className="tag">Docker</span>
-                      <span className="tag">AWS</span>
+                      <span className="tag">MySQL</span>
+                      <span className="tag">Neo4j</span>
+                      <span className="tag">Qdrant</span>
+                      <span className="tag">ETL Pipelines</span>
                     </div>
                   </div>
                   <div className="skill-row">
-                    <span className="skill-label">Backend</span>
+                    <span className="skill-label">Web &amp; APIs</span>
                     <div className="skill-tags">
                       <span className="tag">Spring Boot</span>
                       <span className="tag">Flask</span>
                       <span className="tag">FastAPI</span>
+                      <span className="tag">React</span>
                       <span className="tag">REST APIs</span>
-                      <span className="tag">microservices</span>
-                      <span className="tag">Qdrant</span>
+                      <span className="tag">OpenAPI</span>
+                      <span className="tag">Microservices</span>
+                      <span className="tag">Streamlit</span>
+                    </div>
+                  </div>
+                  <div className="skill-row">
+                    <span className="skill-label">DevOps</span>
+                    <div className="skill-tags">
+                      <span className="tag">Docker</span>
+                      <span className="tag">AWS (EC2, S3)</span>
+                      <span className="tag">Git</span>
+                      <span className="tag">GitHub Actions</span>
+                      <span className="tag">Jenkins</span>
+                      <span className="tag">CI/CD</span>
+                      <span className="tag">pytest</span>
+                      <span className="tag">Splunk</span>
                     </div>
                   </div>
                 </div>
@@ -265,13 +256,25 @@ function Home() {
                 <h3>Selected Results</h3>
                 <ul className="bullet-list">
                   <li>
-                    Found that an IoT benchmark over 206,000 network flows leaked the identity of the capture session each flow came from. Under an honest split, PR-AUC fell from 0.981 to 0.125.
-                  </li>
-                  <li>
                     Harmonized 10.8 million NOAA and Ocean Networks Canada observations into a 3.69 million row forecasting table, served through FastAPI.
                   </li>
                   <li>
+                    Selected binary XGBoost for IoT intrusion detection on 206,000 network flows, reaching 99.5% recall at 0.94% FPR under a 1% false positive budget.
+                  </li>
+                  <li>
                     Published 27 versioned REST endpoints that four peer teams built against, backed by 71 pytest tests.
+                  </li>
+                  <li>
+                    Split a marketplace into six Flask services with isolated MySQL schemas and routed durable messages through RabbitMQ.
+                  </li>
+                  <li>
+                    Recovered 50 listener tags from song lyrics alone, where a MiniLM embedding baseline tied TF-IDF at micro F1 0.315.
+                  </li>
+                  <li>
+                    Implemented the published Isolation Forest algorithm in NumPy over 1,093,203 eBird records processed with PySpark.
+                  </li>
+                  <li>
+                    Placed in the top 250 of 1,500 participants in IMC's 64 Bids challenge and deployed a multi output regression service for the Shell.ai Hackathon 2025.
                   </li>
                 </ul>
               </div>

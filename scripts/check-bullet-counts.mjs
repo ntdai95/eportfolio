@@ -11,7 +11,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 const expectations = {
   'src/pages/Home.jsx': {
-    'Selected Results': 3,
+    // 2026-12-26: the project detail moved here from the About, one bullet per project in ranking order
+    'Selected Results': 7,
     'Math and Computer Science Teacher': 3,
     'Software Developer': 4,
     'Accounting Intern': 3,

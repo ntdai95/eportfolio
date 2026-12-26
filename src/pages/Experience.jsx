@@ -16,7 +16,7 @@ function Experience() {
               <article className="card">
                 <h3>Math and Computer Science Teacher</h3>
                 <p className="edu-meta">
-                  APU American International Schools · Aug 2024 – Dec 2024 · Da Nang City, Vietnam
+                  APU American International Schools · Aug 2024 –⁠ Dec 2024 · Da Nang City, Vietnam
                 </p>
                 <ul className="bullet-list">
                   <li>
@@ -47,7 +47,7 @@ function Experience() {
               <article className="card">
                 <h3>Software Developer</h3>
                 <p className="edu-meta">
-                  T-Mobile (via BeaconFire Inc.) · Jun 2022 – Apr 2024 · Bellevue, WA, USA
+                  T-Mobile (via BeaconFire Inc.) · Jun 2022 –⁠ Apr 2024 · Bellevue, WA, USA
                 </p>
                 <ul className="bullet-list">
                   <li>
@@ -81,7 +81,7 @@ function Experience() {
               <article className="card">
                 <h3>Accounting Intern</h3>
                 <p className="edu-meta">
-                  Better Business Tax &amp; Accounting Corporation · Feb 2020 – May 2020 · Renton, WA, USA
+                  Better Business Tax &amp; Accounting Corporation · Feb 2020 –⁠ May 2020 · Renton, WA, USA
                 </p>
                 <ul className="bullet-list">
                   <li>
@@ -107,10 +107,10 @@ function Experience() {
 
           <p style={{ marginTop: '2.5rem', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
             <strong>Interested in working together?</strong>
-            <a href="mailto:ngotandai95@gmail.com" className="btn secondary">Send Email</a>
-            <a href="https://linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
+            <a href="mailto:ngotandai95@gmail.com" className="btn primary">Send Email</a>
+            <a href="https://www.linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
           </p>
-          <Link to="/" className="btn primary">← Back to home</Link>
+          <Link to="/" className="back-link">← Back to home</Link>
         </div>
       </section>
     </PageTransition>

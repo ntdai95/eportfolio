@@ -122,10 +122,10 @@ function Hackathons() {
 
           <p style={{ marginTop: '2.5rem', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
             <strong>Interested in working together?</strong>
-            <a href="mailto:ngotandai95@gmail.com" className="btn secondary">Send Email</a>
-            <a href="https://linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
+            <a href="mailto:ngotandai95@gmail.com" className="btn primary">Send Email</a>
+            <a href="https://www.linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
           </p>
-          <Link to="/" className="btn primary">← Back to home</Link>
+          <Link to="/" className="back-link">← Back to home</Link>
         </div>
       </section>
     </PageTransition>

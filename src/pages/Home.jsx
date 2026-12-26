@@ -54,7 +54,7 @@ function Home() {
           <motion.div className="hero-text" variants={heroItem} style={{ y: textY }}>
             <span className="badge-available">
               <span className="badge-pulse" />
-              Available · Co-op May 2027 – Apr 2028 · Canada (Remote OK)
+              <span><span className="badge-seg">Available</span> · <span className="badge-seg">Co-op May 2027 – Apr 2028</span> · <span className="badge-seg">Canada (Remote OK)</span></span>
             </span>
             <h1 style={{ margin: '0 0 0.2rem' }}>
               <SplitText delay={0.35}>Tan Dai Ngo</SplitText>
@@ -296,7 +296,7 @@ function Home() {
                 <div>
                   <h3>Master of Engineering (MEng), Applied Data Science (Co-op)</h3>
                   <p className="edu-meta">
-                    University of Victoria · Sep 2025 – Apr 2028 (Expected)
+                    University of Victoria · Sep 2025 –⁠ Apr 2028 (Expected)
                     <br />
                     GPA: 8.78 / 9.00
                   </p>
@@ -314,7 +314,7 @@ function Home() {
                 <div>
                   <h3>Master of Science (MS), Computer Science</h3>
                   <p className="edu-meta">
-                    University of Chicago · Sep 2020 – Mar 2022
+                    University of Chicago · Sep 2020 –⁠ Mar 2022
                   </p>
                 </div>
               </div>
@@ -330,7 +330,7 @@ function Home() {
                 <div>
                   <h3>Bachelor of Science (BS), Economics</h3>
                   <p className="edu-meta">
-                    University of Washington · Sep 2015 – Aug 2019
+                    University of Washington · Sep 2015 –⁠ Aug 2019
                     <br />
                     Minors: Informatics, Applied Mathematics · GPA: 3.57 / 4.00
                     <br />
@@ -351,9 +351,7 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Math and Computer Science Teacher</h3>
               <p className="edu-meta">
-                APU American International Schools
-                <br />
-                Aug 2024 – Dec 2024 · Da Nang City, Vietnam
+                APU American International Schools · Aug 2024 –⁠ Dec 2024 · Da Nang City, Vietnam
               </p>
               <ul className="bullet-list">
                 <li>
@@ -373,9 +371,7 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Software Developer</h3>
               <p className="edu-meta">
-                T-Mobile (via BeaconFire Inc.)
-                <br />
-                Jun 2022 – Apr 2024 · Bellevue, WA, USA
+                T-Mobile (via BeaconFire Inc.) · Jun 2022 –⁠ Apr 2024 · Bellevue, WA, USA
               </p>
               <ul className="bullet-list">
                 <li>
@@ -396,9 +392,7 @@ function Home() {
             <StaggerItem as="article" className="card">
               <h3>Accounting Intern</h3>
               <p className="edu-meta">
-                Better Business Tax &amp; Accounting Corporation
-                <br />
-                Feb 2020 – May 2020 · Renton, WA, USA
+                Better Business Tax &amp; Accounting Corporation · Feb 2020 –⁠ May 2020 · Renton, WA, USA
               </p>
               <ul className="bullet-list">
                 <li>
@@ -469,8 +463,8 @@ function Home() {
             <div className="cta-card">
               <h3>Let's work together</h3>
               <p>
-                I'm actively seeking co-op / internship roles in data science, ML engineering,
-                data engineering, or software engineering (May 2027 – Apr 2028). Open to remote or relocating
+                I'm actively seeking co-op or internship roles in data science, machine learning,
+                data engineering, or software engineering (May 2027 –⁠ Apr 2028). Open to remote or relocating
                 anywhere in Canada.
               </p>
               <div className="cta-actions">
@@ -481,14 +475,14 @@ function Home() {
                   href="https://www.linkedin.com/in/ntdai95"
                   target="_blank"
                   rel="noreferrer"
-                  className="btn primary"
+                  className="btn secondary"
                 >
                   Connect on LinkedIn →
                 </a>
               </div>
               <div className="cta-links">
                 <a href="mailto:ngotandai95@gmail.com" className="cta-link-item">
-                  <span>✉️</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
                   ngotandai95@gmail.com
                 </a>
                 <a
@@ -497,7 +491,7 @@ function Home() {
                   rel="noreferrer"
                   className="cta-link-item"
                 >
-                  <span>🔗</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
                   linkedin.com/in/ntdai95
                 </a>
                 <a
@@ -506,7 +500,7 @@ function Home() {
                   rel="noreferrer"
                   className="cta-link-item"
                 >
-                  <span>🧑‍💻</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
                   github.com/ntdai95
                 </a>
               </div>

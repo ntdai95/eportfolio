@@ -69,7 +69,7 @@ function Projects() {
               <span className="featured-badge">★ Featured</span>
               <h3>Multi-Stage IoT Intrusion Detection (Team of 7)</h3>
               <p className="edu-meta">
-                Capstone Project (ECE 592B)
+                Capstone Project (ECE 592B)
                 <br />
                 University of Victoria, May 2026 – Aug 2026
               </p>
@@ -110,7 +110,7 @@ function Projects() {
               </div>
               <h3>Distributed Facility Reservation System (Team of 4)</h3>
               <p className="edu-meta">
-                Applied Software Engineering (MPCS 51220)
+                Applied Software Engineering (MPCS 51220)
                 <br />
                 University of Chicago, Apr 2021 – May 2021
               </p>
@@ -154,7 +154,7 @@ function Projects() {
               </div>
               <h3>Auction Marketplace Microservices (Team of 4)</h3>
               <p className="edu-meta">
-                Topics in Software Engineering (MPCS 51205)
+                Topics in Software Engineering (MPCS 51205)
                 <br />
                 University of Chicago, Feb 2021 – Mar 2021
               </p>
@@ -196,7 +196,7 @@ function Projects() {
               </div>
               <h3>Predicting Social Tags from Song Lyrics (Team of 2)</h3>
               <p className="edu-meta">
-                Music Retrieval Techniques (CSC 575)
+                Music Retrieval Techniques (CSC 575)
                 <br />
                 University of Victoria, Oct 2026 – Dec 2026
               </p>
@@ -240,7 +240,7 @@ function Projects() {
               </div>
               <h3>Anomaly Detection at Scale on Species Data (Team of 3)</h3>
               <p className="edu-meta">
-                Systems for Massive Datasets (CSC 502)
+                Systems for Massive Datasets (CSC 502)
                 <br />
                 University of Victoria, Mar 2026 – Apr 2026
               </p>
@@ -284,7 +284,7 @@ function Projects() {
               </div>
               <h3>Stock Sentiment Analysis (Team of 4)</h3>
               <p className="edu-meta">
-                Algorithms and Data Models (CSC 501)
+                Algorithms and Data Models (CSC 501)
                 <br />
                 University of Victoria, Nov 2025 – Dec 2025
               </p>
@@ -367,7 +367,7 @@ function Projects() {
               </div>
               <h3>Belay Real-Time Chat Application</h3>
               <p className="edu-meta">
-                Web Development (MPCS 52553)
+                Web Development (MPCS 52553)
                 <br />
                 University of Chicago, Jan 2022 – Feb 2022
               </p>
@@ -407,7 +407,7 @@ function Projects() {
               </div>
               <h3>Support Ticket Triage (Team of 4)</h3>
               <p className="edu-meta">
-                Selected Topics in Computer Engineering: Artificial Intelligence (ECE 569A)
+                Selected Topics in Computer Engineering: Artificial Intelligence (ECE 569A)
                 <br />
                 University of Victoria, May 2026 – Jun 2026
               </p>
@@ -448,7 +448,7 @@ function Projects() {
               </div>
               <h3>Loan Approval Classifier (Team of 6)</h3>
               <p className="edu-meta">
-                Data Mining (CSC 503)
+                Data Mining (CSC 503)
                 <br />
                 University of Victoria, Jul 2026 – Aug 2026
               </p>
@@ -520,10 +520,10 @@ function Projects() {
 
           <p style={{ marginTop: '2.5rem', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
             <strong>Interested in working together?</strong>
-            <a href="mailto:ngotandai95@gmail.com" className="btn secondary">Send Email</a>
-            <a href="https://linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
+            <a href="mailto:ngotandai95@gmail.com" className="btn primary">Send Email</a>
+            <a href="https://www.linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
           </p>
-          <Link to="/" className="btn primary">← Back to home</Link>
+          <Link to="/" className="back-link">← Back to home</Link>
         </div>
       </section>
     </PageTransition>

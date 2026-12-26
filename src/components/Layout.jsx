@@ -151,7 +151,7 @@ function Layout({ children }) {
           <span>© {currentYear} Tan Dai Ngo</span>
           <div className="footer-links">
             <a href="mailto:ngotandai95@gmail.com">Email</a>
-            <a href="https://linkedin.com/in/ntdai95" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/ntdai95" target="_blank" rel="noreferrer">LinkedIn</a>
             <a href="https://github.com/ntdai95" target="_blank" rel="noreferrer">GitHub</a>
           </div>
           <span>Data &amp; Software Portfolio</span>

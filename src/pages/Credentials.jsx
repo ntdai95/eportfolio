@@ -16,7 +16,7 @@ function Credentials() {
             <StaggerItem as="article" className="card">
               <h3>Building with the Claude API</h3>
               <p className="edu-meta">
-                Issued by Anthropic · Dec 2026 ·
+                Issued by Anthropic · Dec 2026 ·
                 Credential ID: 111a278b23c0d28a142004db67533240
               </p>
               <p className="muted">
@@ -47,7 +47,7 @@ function Credentials() {
             <StaggerItem as="article" className="card">
               <h3>Google Advanced Data Analytics Specialization</h3>
               <p className="edu-meta">
-                Issued by Google · Jun 2025 · Credential ID: QCVMY2HTFEJL
+                Issued by Google · Jun 2025 · Credential ID: QCVMY2HTFEJL
               </p>
               <p className="muted">
                 Specialization covering exploratory data analysis, visualization,
@@ -76,7 +76,7 @@ function Credentials() {
             <StaggerItem as="article" className="card">
               <h3>Certificate in Quantitative Managerial Economics</h3>
               <p className="edu-meta">
-                Department of Economics, University of Washington · Apr 2019
+                Department of Economics, University of Washington · Apr 2019
               </p>
               <p className="muted">
                 Concentration in econometric theory and practice, computational
@@ -203,7 +203,7 @@ function Credentials() {
           <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">
               <h3>IELTS Academic – Overall Band 8.0</h3>
-              <p className="edu-meta">Issued by IDP IELTS · Jun 2024</p>
+              <p className="edu-meta">Issued by IDP IELTS · Jun 2024</p>
               <p className="muted">
                 Listening: 7.5 · Reading: 8.5 · Writing: 7.5 · Speaking: 7.5
               </p>
@@ -216,7 +216,7 @@ function Credentials() {
 
             <StaggerItem as="article" className="card">
               <h3>Annual Dean's List</h3>
-              <p className="edu-meta">University of Washington · Aug 2019</p>
+              <p className="edu-meta">University of Washington · Aug 2019</p>
               <p className="muted">
                 Recognized for academic excellence in undergraduate studies in
                 Economics, Informatics, and Applied Mathematics.
@@ -230,9 +230,9 @@ function Credentials() {
 
             <StaggerItem as="article" className="card">
               <h3>FIDE Rating – 1825</h3>
-              <p className="edu-meta">FIDE · Jan 2008</p>
+              <p className="edu-meta">FIDE · Jan 2008</p>
               <p className="muted">
-                Competitive chess player with official international rating.
+                Competitive chess player with an official international rating.
               </p>
               <p style={{ marginTop: '1rem' }}>
                 <a href="https://ratings.fide.com/profile/707937" target="_blank" rel="noreferrer" className="btn primary">
@@ -242,7 +242,7 @@ function Credentials() {
             </StaggerItem>
           </StaggerGrid>
 
-          <StaggerGrid className="cards-grid three-col" style={{ marginTop: '1.25rem' }}>
+          <StaggerGrid className="cards-grid three-col" style={{ marginTop: '1.5rem' }}>
             <StaggerItem as="article" className="card">
               <h3>English</h3>
               <p className="muted">Full professional proficiency</p>
@@ -259,10 +259,10 @@ function Credentials() {
 
           <p style={{ marginTop: '2.5rem', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
             <strong>Interested in working together?</strong>
-            <a href="mailto:ngotandai95@gmail.com" className="btn secondary">Send Email</a>
-            <a href="https://linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
+            <a href="mailto:ngotandai95@gmail.com" className="btn primary">Send Email</a>
+            <a href="https://www.linkedin.com/in/ntdai95" target="_blank" rel="noreferrer" className="btn secondary">Connect on LinkedIn</a>
           </p>
-          <Link to="/" className="btn primary">← Back to home</Link>
+          <Link to="/" className="back-link">← Back to home</Link>
         </div>
       </section>
     </PageTransition>

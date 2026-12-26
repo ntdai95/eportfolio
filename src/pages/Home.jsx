@@ -486,7 +486,7 @@ function Home() {
                   </div>
                   <div>
                     <dt>Location</dt>
-                    <dd>Remote, or relocating anywhere in Canada</dd>
+                    <dd>Remote or relocating anywhere in Canada</dd>
                   </div>
                   <div>
                     <dt>Authorization</dt>

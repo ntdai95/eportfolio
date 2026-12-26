@@ -111,7 +111,7 @@ a:hover {
    ============================================================ */
 .container {
   width: 100%;
-  max-width: var(--max-w);
+  max-width: calc(var(--max-w) + 3rem);
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -273,7 +273,14 @@ a:hover {
   border: none !important;
   box-shadow: none !important;
   border-radius: 0 !important;
-  padding: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Keep the container's side gutters so every section lines up with the header */
+.container.section-inner {
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
 }
 
 /* Section headings */
@@ -552,7 +559,6 @@ a:hover {
   border-color: rgba(56, 189, 248, 0.5);
 }
 
-
 /* ============================================================
    CARDS
    ============================================================ */
@@ -562,19 +568,62 @@ a:hover {
   gap: 1.5rem;
 }
 
+/* Two columns only when the longest card title still fits on one line */
 .cards-grid.two-col {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 528px), 1fr));
 }
 
 .cards-grid.three-col {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
+/* Cards in a row keep their buttons on one baseline. Flex items do not
+   collapse margins, so the top margins that used to collapse are reset
+   to keep every gap the same as in normal flow. */
+.cards-grid.two-col > .card,
+.cards-grid.three-col > .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.cards-grid.two-col > .card > .edu-meta,
+.cards-grid.two-col > .card > .bullet-list {
+  margin-top: 0;
+}
+
+.cards-grid.three-col > .card > p {
+  margin-top: 0.35rem;
+}
+
+.cards-grid.three-col > .card > .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.cards-grid.two-col > .card > p:has(> .btn) {
+  margin-top: auto !important;
+  padding-top: 1rem;
+}
+
+.cards-grid.two-col > .card > .featured-badge {
+  align-self: flex-start;
+}
+
+/* Equal space above and below card content */
+.card > :last-child,
+.activity-header .edu-meta:last-child {
+  margin-bottom: 0;
+}
+
+.about-section p {
+  max-width: 70ch;
+}
+
 .card {
   background: linear-gradient(160deg, rgba(18, 32, 64, 0.95) 0%, rgba(10, 20, 44, 0.98) 100%);
   border-radius: var(--r-lg);
   border: 1px solid rgba(148, 163, 184, 0.13);
-  padding: 1.75rem 2rem;
+  padding: 1.75rem;
   box-shadow: var(--sh-card), inset 0 1px 0 rgba(255,255,255,0.04);
   transition:
     transform 0.3s var(--ease),
@@ -603,8 +652,7 @@ a:hover {
   margin: 0 0 0.6rem;
   font-size: 1.05rem;
   font-weight: 700;
-  letter-spacing: -0.005em;
-  word-spacing: 0.05em;
+  letter-spacing: 0;
   text-wrap: balance;
   line-height: 1.3;
   color: var(--text);
@@ -936,9 +984,9 @@ a:hover {
    METRICS STRIP
    ============================================================ */
 .metrics-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 2.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 1rem 2.5rem;
   margin-top: 1.75rem;
   padding-top: 1.5rem;
   border-top: 1px solid rgba(148, 163, 184, 0.12);
@@ -1006,8 +1054,8 @@ a:hover {
    PROJECT CARD, full-width banner image
    ============================================================ */
 .project-card-img-wrap {
-  margin: -1.75rem -2rem 1.5rem;
-  width: calc(100% + 4rem);
+  margin: -1.75rem -1.75rem 1.5rem;
+  width: calc(100% + 3.5rem);
   height: 210px;
   overflow: hidden;
   border-radius: calc(var(--r-lg) - 1px) calc(var(--r-lg) - 1px) 0 0;
@@ -1351,6 +1399,7 @@ body::after {
 h1, h2, h3 {
   font-family: var(--font-heading);
   letter-spacing: -0.03em;
+  word-spacing: 0.06em;
 }
 
 /* ============================================================
@@ -1675,4 +1724,29 @@ h1, h2, h3 {
   .type-cursor { animation: none; opacity: 1; }
   .hero-photo-ring { animation: none; }
   .preloader-bar { transition: none; }
+}
+
+/* Phone overrides stay last so they win over the base rules above */
+@media (max-width: 520px) {
+  .badge-available {
+    white-space: normal;
+    border-radius: 12px;
+    line-height: 1.5;
+  }
+
+  /* The two short stats share a row and the two long ones get a full row each */
+  .metrics-strip {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: row dense;
+  }
+
+  .metrics-strip .metric:nth-child(2),
+  .metrics-strip .metric:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+
+  .activity-header {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
 }

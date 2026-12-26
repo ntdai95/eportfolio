@@ -134,7 +134,7 @@ function Home() {
       </div>
 
       {/* ABOUT */}
-      <section className="section">
+      <section className="section about-section">
         <div className="container section-inner">
           <FadeIn><h2>About</h2></FadeIn>
           <FadeIn delay={0.05}>
@@ -347,7 +347,7 @@ function Home() {
       <section className="section section-darker">
         <div className="container section-inner">
           <FadeIn><h2>Recent Experience</h2></FadeIn>
-          <StaggerGrid className="cards-grid three-col">
+          <StaggerGrid className="cards-grid">
             <StaggerItem as="article" className="card">
               <h3>Math and Computer Science Teacher</h3>
               <p className="edu-meta">

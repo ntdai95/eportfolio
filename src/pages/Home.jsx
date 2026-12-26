@@ -134,7 +134,7 @@ function Home() {
       </div>
 
       {/* ABOUT */}
-      <section className="section about-section">
+      <section className="section">
         <div className="container section-inner">
           <FadeIn><h2>About</h2></FadeIn>
           <FadeIn delay={0.05}>

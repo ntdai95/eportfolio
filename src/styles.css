@@ -615,10 +615,6 @@ a:hover {
   margin-bottom: 0;
 }
 
-.about-section p {
-  max-width: 70ch;
-}
-
 .card {
   background: linear-gradient(160deg, rgba(18, 32, 64, 0.95) 0%, rgba(10, 20, 44, 0.98) 100%);
   border-radius: var(--r-lg);
